@@ -1,5 +1,7 @@
 # Customer Insights for CS & Product
 
+**Live demo:** https://cloris-la-customer-insights-dashboard-app-jd2o29.streamlit.app/
+
 A small, end-to-end demo of how customer conversations and product usage data can be turned into a
 weekly insights dashboard for Customer Success and Product teams:
 
