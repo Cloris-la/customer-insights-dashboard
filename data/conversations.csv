@@ -1,0 +1,666 @@
+conversation_id,account_id,date,channel,text,_true_topic,_true_sentiment
+CONV-00001,ACC-003,2026-06-22,support_ticket,"Hi team, The iPhone app freezes when I try to edit a note. Cheers, Chloé Becker",mobile_bugs,negative
+CONV-00002,ACC-023,2026-06-22,support_ticket,"Accuracy is poor when reps speak with a strong accent. Can we train it on our vocabulary? Best regards, Camille Müller (camille.müller@castellan.example)",transcription,negative
+CONV-00003,ACC-030,2026-06-22,in_app_chat,"Hello, The app crashed in a basement with no network and the whole visit note was gone.",offline,negative
+CONV-00004,ACC-026,2026-06-22,cs_call_note,"Our French-speaking team in Wallonia wants the interface in French. Is that on the roadmap? Best regards, Sarah Schmidt (sarah.schmidt@granite.example)",language,neutral
+CONV-00005,ACC-017,2026-06-22,in_app_chat,"Hello, Could you help us set up the templates for our visit reports? Cheers, Jan Wagner",onboarding,neutral
+CONV-00006,ACC-014,2026-06-22,cs_call_note,"Hi Jo, Our VP asked if we can see trends across all visit notes, not just per rep. Best regards, Lukas Jacobs (lukas.jacobs@alder.example)",manager_reporting,neutral
+CONV-00007,ACC-030,2026-06-22,support_ticket,"Good morning, Mixed Dutch and English in one recording gives strange summaries. Any tips? Cheers, Anna Claes",language,neutral
+CONV-00008,ACC-007,2026-06-23,support_ticket,"Hi team, Do you support German dialects? Our Bavarian reps struggle a bit.",language,neutral
+CONV-00009,ACC-028,2026-06-23,support_ticket,"Good morning, The Android app drains the battery very fast during long drives. Thanks, Felix Maes",mobile_bugs,negative
+CONV-00010,ACC-011,2026-06-23,in_app_chat,"Hi team, Just wanted to say the reps love the meeting prep, it saves them a lot of time. You can call me on +32 475 34 63 40. Koen Jacobs",praise,positive
+CONV-00011,ACC-011,2026-06-23,in_app_chat,"Hi Wout, Some summaries leave out the next steps the rep clearly mentioned in the recording. You can call me on +32 483 41 18 29. Bram Fontaine",transcription,negative
+CONV-00012,ACC-006,2026-06-24,cs_call_note,Can you send the invoice for Q3 again? Finance can't find it. You can call me on +32 485 94 46 42. Anna Müller,billing_seats,neutral
+CONV-00013,ACC-023,2026-06-24,support_ticket,"Good morning, Opportunities in Salesforce get overwritten when the note syncs. This is a serious problem for our pipeline reviews. Cheers, Jonas Becker",crm_sync,negative
+CONV-00014,ACC-011,2026-06-24,cs_call_note,"Hi team, Just wanted to say the reps love the meeting prep, it saves them a lot of time. Best regards, Wout Willems (wout.willems@lumen.example)",praise,positive
+CONV-00015,ACC-002,2026-06-24,cs_call_note,"Good morning, Visit notes are not showing up in Salesforce since yesterday. Our reps are logging everything twice now. You can call me on +32 489 34 98 42. Lena Maes",crm_sync,negative
+CONV-00016,ACC-025,2026-06-24,cs_call_note,"Hi team, Opportunities in Dynamics get overwritten when the note syncs. This is a serious problem for our pipeline reviews. Thanks, Koen Laurent",crm_sync,negative
+CONV-00017,ACC-007,2026-06-24,cs_call_note,"Hello, Our legal team asks where the recordings are stored and for how long. Cheers, Sofie Peeters",privacy,neutral
+CONV-00018,ACC-008,2026-06-25,cs_call_note,"Hello, We have 12 new reps starting next month. Can you run a training session for them?",onboarding,neutral
+CONV-00019,ACC-001,2026-06-25,cs_call_note,"Hi team, Can customer names be removed automatically from the transcripts? Cheers, Felix Janssens",privacy,neutral
+CONV-00020,ACC-005,2026-06-26,support_ticket,"Hello, Our legal team asks where the recordings are stored and for how long. Cheers, Lukas Jacobs",privacy,neutral
+CONV-00021,ACC-007,2026-06-26,support_ticket,"Hello, After the last update the app logs me out every day.",mobile_bugs,negative
+CONV-00022,ACC-010,2026-06-26,support_ticket,"Good morning, We have 12 new reps starting next month. Can you run a training session for them? Cheers, Julie Laurent",onboarding,neutral
+CONV-00023,ACC-029,2026-06-26,cs_call_note,"Hello, Do you have a DPA we can sign? Works council wants to review the tool. Best regards, Sofie Becker (sofie.becker@fjord.example)",privacy,neutral
+CONV-00024,ACC-026,2026-06-27,cs_call_note,"Good morning, Just wanted to say the reps love the meeting prep, it saves them a lot of time. Thanks, Lena Willems",praise,positive
+CONV-00025,ACC-027,2026-06-27,support_ticket,Can you send the invoice for Q3 again? Finance can't find it.,billing_seats,neutral
+CONV-00026,ACC-026,2026-06-27,cs_call_note,"Hi Jo, Our legal team asks where the recordings are stored and for how long. Cheers, Thomas Laurent",privacy,neutral
+CONV-00027,ACC-026,2026-06-27,in_app_chat,"Hi team, Opportunities in HubSpot get overwritten when the note syncs. This is a serious problem for our pipeline reviews. Best regards, Anna Laurent (anna.laurent@granite.example)",crm_sync,negative
+CONV-00028,ACC-012,2026-06-28,cs_call_note,"Sales managers would love a weekly overview of what customers mention most. Cheers, Sofie Wagner",manager_reporting,neutral
+CONV-00029,ACC-010,2026-06-28,in_app_chat,"Good morning, The iPhone app freezes when I try to edit a note. Best regards, Pieter Claes (pieter.claes@polaris.example)",mobile_bugs,negative
+CONV-00030,ACC-030,2026-06-28,support_ticket,"Hello, Sales managers would love a weekly overview of what customers mention most. Best regards, Camille Wagner (camille.wagner@lys.example)",manager_reporting,neutral
+CONV-00031,ACC-012,2026-06-28,in_app_chat,"The follow-up email drafts are a big hit with the team. Best regards, Jonas Becker (jonas.becker@scheldt.example)",praise,positive
+CONV-00032,ACC-015,2026-06-29,cs_call_note,"Hello, Voice notes recorded in the car are hard to understand for the app, lots of wrong words. Cheers, Koen Claes",transcription,negative
+CONV-00033,ACC-014,2026-06-29,in_app_chat,"Hello, Just wanted to say the reps love the meeting prep, it saves them a lot of time. Thanks, Pieter Fontaine",praise,positive
+CONV-00034,ACC-011,2026-06-29,cs_call_note,"Good morning, Is there an offline mode? Half of our visits are in plants with no coverage. Cheers, Bram Wagner",offline,negative
+CONV-00035,ACC-028,2026-06-30,support_ticket,The iPhone app freezes when I try to edit a note.,mobile_bugs,negative
+CONV-00036,ACC-015,2026-06-30,support_ticket,"Hi team, We are reviewing all our sales tools before the renewal. Can you share usage numbers per rep? Thanks, Koen Janssens",billing_seats,neutral
+CONV-00037,ACC-015,2026-06-30,support_ticket,"Hi team, After the last update the app logs me out every day. Cheers, Jan Fontaine",mobile_bugs,negative
+CONV-00038,ACC-006,2026-06-30,cs_call_note,"Hi team, Our French-speaking team in Wallonia wants the interface in French. Is that on the roadmap? Cheers, Camille Mertens",language,neutral
+CONV-00039,ACC-012,2026-07-01,cs_call_note,"Hi team, Reps often have no signal at customer sites. The recording is lost when the connection drops.",offline,negative
+CONV-00040,ACC-012,2026-07-02,in_app_chat,"Hi team, Do you have a DPA we can sign? Works council wants to review the tool. Thanks, Claire Wagner",privacy,neutral
+CONV-00041,ACC-011,2026-07-02,support_ticket,"Hi Lisa, Is there an offline mode? Half of our visits are in plants with no coverage. Thanks, Sarah Lambert",offline,negative
+CONV-00042,ACC-029,2026-07-02,support_ticket,"Hi team, How does pricing work if we add another business unit? Thanks, Anna Dubois",billing_seats,neutral
+CONV-00043,ACC-027,2026-07-03,cs_call_note,"Hi Jo, Our admin time went down a lot since we rolled out the app. Thanks team! Thanks, Emma Becker",praise,positive
+CONV-00044,ACC-005,2026-07-03,support_ticket,"Hello, Our admin time went down a lot since we rolled out the app. Thanks team!",praise,positive
+CONV-00045,ACC-007,2026-07-03,support_ticket,"Hi team, Our admin time went down a lot since we rolled out the app. Thanks team! Thanks, Pieter Mertens",praise,positive
+CONV-00046,ACC-018,2026-07-03,support_ticket,"Hi team, Our VP asked if we can see trends across all visit notes, not just per rep. You can call me on +32 482 17 13 48. Camille Claes",manager_reporting,neutral
+CONV-00047,ACC-030,2026-07-04,support_ticket,"Good morning, Can you send the invoice for Q3 again? Finance can't find it. You can call me on +32 486 55 12 77. Wout Müller",billing_seats,neutral
+CONV-00048,ACC-005,2026-07-05,cs_call_note,"Can you send the invoice for Q3 again? Finance can't find it. Best regards, Pieter De Smet (pieter.desmet@ostend.example)",billing_seats,neutral
+CONV-00049,ACC-018,2026-07-05,support_ticket,"Good morning, Can you send the invoice for Q3 again? Finance can't find it.",billing_seats,neutral
+CONV-00050,ACC-025,2026-07-05,in_app_chat,"Hi team, Is it possible to export all visit insights to Excel or Power BI?",manager_reporting,neutral
+CONV-00051,ACC-021,2026-07-06,support_ticket,"Hi Jo, Could you help us set up the templates for our visit reports? Cheers, Lukas Fontaine",onboarding,neutral
+CONV-00052,ACC-002,2026-07-06,in_app_chat,"Hello, Could you help us set up the templates for our visit reports? Thanks, Chloé Müller",onboarding,neutral
+CONV-00053,ACC-024,2026-07-07,support_ticket,"Hi team, We have 12 new reps starting next month. Can you run a training session for them?",onboarding,neutral
+CONV-00054,ACC-023,2026-07-07,support_ticket,"We are reviewing all our sales tools before the renewal. Can you share usage numbers per rep? Best regards, Jan Peeters (jan.peeters@castellan.example)",billing_seats,neutral
+CONV-00055,ACC-008,2026-07-08,cs_call_note,Where can I find a short guide to share with new users? You can call me on +32 480 88 10 57. Sofie Laurent,onboarding,neutral
+CONV-00056,ACC-003,2026-07-08,support_ticket,Sync to Salesforce takes hours instead of minutes. Managers can't see this week's visits.,crm_sync,negative
+CONV-00057,ACC-014,2026-07-09,support_ticket,"Good morning, Mixed German and English in one recording gives strange summaries. Any tips? Thanks, Julie Jacobs",language,neutral
+CONV-00058,ACC-007,2026-07-10,support_ticket,"Hi Lisa, Just wanted to say the reps love the meeting prep, it saves them a lot of time. You can call me on +32 476 92 20 68. Emma Schmidt",praise,positive
+CONV-00059,ACC-017,2026-07-10,cs_call_note,"Good morning, Visit notes are not showing up in Salesforce since yesterday. Our reps are logging everything twice now.",crm_sync,negative
+CONV-00060,ACC-009,2026-07-10,in_app_chat,"Hello, Our legal team asks where the recordings are stored and for how long. Cheers, Jan Müller",privacy,neutral
+CONV-00061,ACC-028,2026-07-11,support_ticket,"Good morning, After the last update the app logs me out every day.",mobile_bugs,negative
+CONV-00062,ACC-005,2026-07-11,support_ticket,"Hi team, Do you support German dialects? Our Bavarian reps struggle a bit. You can call me on +32 492 66 62 26. Jonas Jacobs",language,neutral
+CONV-00063,ACC-010,2026-07-11,support_ticket,"Hi team, Is there an offline mode? Half of our visits are in plants with no coverage. Thanks, Anna Janssens",offline,negative
+CONV-00064,ACC-020,2026-07-11,in_app_chat,"Hi Wout, Accuracy is poor when reps speak with a strong accent. Can we train it on our vocabulary? Cheers, Camille Maes",transcription,negative
+CONV-00065,ACC-020,2026-07-11,cs_call_note,"Hi Wout, Sync to Salesforce takes hours instead of minutes. Managers can't see this week's visits. You can call me on +32 483 50 71 80. Camille Willems",crm_sync,negative
+CONV-00066,ACC-019,2026-07-11,in_app_chat,"Hi team, Can customer names be removed automatically from the transcripts? Thanks, Nina Becker",privacy,neutral
+CONV-00067,ACC-019,2026-07-11,support_ticket,"Hi Wout, Is there an offline mode? Half of our visits are in plants with no coverage.",offline,negative
+CONV-00068,ACC-012,2026-07-12,support_ticket,"Hi team, Just wanted to say the reps love the meeting prep, it saves them a lot of time. Cheers, Koen Claes",praise,positive
+CONV-00069,ACC-019,2026-07-12,in_app_chat,"Hello, How do I add new users and assign them to the right team? Thanks, Felix Lambert",onboarding,neutral
+CONV-00070,ACC-008,2026-07-12,support_ticket,"Hello, The Android app drains the battery very fast during long drives. Thanks, Nina Dubois",mobile_bugs,negative
+CONV-00071,ACC-010,2026-07-12,support_ticket,"Hello, Our VP asked if we can see trends across all visit notes, not just per rep. Thanks, Marc Jacobs",manager_reporting,neutral
+CONV-00072,ACC-023,2026-07-12,cs_call_note,"Hi team, Sales managers would love a weekly overview of what customers mention most. Cheers, Marc Becker",manager_reporting,neutral
+CONV-00073,ACC-021,2026-07-13,cs_call_note,"Hi team, How do I add new users and assign them to the right team?",onboarding,neutral
+CONV-00074,ACC-010,2026-07-13,support_ticket,"Hi team, Is it possible to export all visit insights to Excel or Power BI? Best regards, Thomas Laurent (thomas.laurent@polaris.example)",manager_reporting,neutral
+CONV-00075,ACC-002,2026-07-13,cs_call_note,We have 12 new reps starting next month. Can you run a training session for them? You can call me on +32 497 71 73 61. Koen Claes,onboarding,neutral
+CONV-00076,ACC-014,2026-07-13,cs_call_note,"Hi team, Is there an offline mode? Half of our visits are in plants with no coverage. Cheers, Lukas Claes",offline,negative
+CONV-00077,ACC-017,2026-07-13,in_app_chat,"Hi team, Some summaries leave out the next steps the rep clearly mentioned in the recording. Best regards, Camille Mertens (camille.mertens@quarry.example)",transcription,negative
+CONV-00078,ACC-010,2026-07-13,support_ticket,"We have 12 new reps starting next month. Can you run a training session for them? Cheers, Thomas Laurent",onboarding,neutral
+CONV-00079,ACC-021,2026-07-14,support_ticket,"Hi team, Some summaries leave out the next steps the rep clearly mentioned in the recording. Thanks, Bram Lambert",transcription,negative
+CONV-00080,ACC-007,2026-07-14,support_ticket,"Just wanted to say the reps love the meeting prep, it saves them a lot of time.",praise,positive
+CONV-00081,ACC-030,2026-07-14,in_app_chat,"Hello, Our admin time went down a lot since we rolled out the app. Thanks team! Best regards, Lena Becker (lena.becker@lys.example)",praise,positive
+CONV-00082,ACC-018,2026-07-14,support_ticket,"Hi Wout, After the last update the app logs me out every day. Cheers, Thomas De Smet",mobile_bugs,negative
+CONV-00083,ACC-015,2026-07-15,support_ticket,"Hello, Great job on the last update, the summaries are much better now. Best regards, Camille Jacobs (camille.jacobs@brabant.example)",praise,positive
+CONV-00084,ACC-018,2026-07-15,cs_call_note,"Hi Jo, Voice notes recorded in the car are hard to understand for the app, lots of wrong words. Best regards, Julie Schmidt (julie.schmidt@halcyon.example)",transcription,negative
+CONV-00085,ACC-012,2026-07-15,cs_call_note,"How do I add new users and assign them to the right team? Cheers, Claire Willems",onboarding,neutral
+CONV-00086,ACC-023,2026-07-15,in_app_chat,"Hi team, Is it possible to export all visit insights to Excel or Power BI? Cheers, Lukas De Smet",manager_reporting,neutral
+CONV-00087,ACC-003,2026-07-16,cs_call_note,"Hi team, Great job on the last update, the summaries are much better now. Thanks, Pieter Wagner",praise,positive
+CONV-00088,ACC-028,2026-07-16,support_ticket,"Hello, Where can I find a short guide to share with new users? Cheers, Emma Jacobs",onboarding,neutral
+CONV-00089,ACC-001,2026-07-16,cs_call_note,"Hello, Our VP asked if we can see trends across all visit notes, not just per rep. Thanks, Wout Willems",manager_reporting,neutral
+CONV-00090,ACC-012,2026-07-16,support_ticket,"Good morning, Opportunities in HubSpot get overwritten when the note syncs. This is a serious problem for our pipeline reviews. Best regards, Thomas Mertens (thomas.mertens@scheldt.example)",crm_sync,negative
+CONV-00091,ACC-026,2026-07-17,cs_call_note,"Hello, Opportunities in Salesforce get overwritten when the note syncs. This is a serious problem for our pipeline reviews. Best regards, Sarah Jacobs (sarah.jacobs@granite.example)",crm_sync,negative
+CONV-00092,ACC-003,2026-07-17,support_ticket,"Good morning, Can you send the invoice for Q3 again? Finance can't find it. Best regards, Sarah Schmidt (sarah.schmidt@vandermeer.example)",billing_seats,neutral
+CONV-00093,ACC-018,2026-07-17,support_ticket,"Hi Lisa, Sync to HubSpot takes hours instead of minutes. Managers can't see this week's visits. Cheers, Camille Claes",crm_sync,negative
+CONV-00094,ACC-010,2026-07-17,in_app_chat,"Hi Wout, Our legal team asks where the recordings are stored and for how long. Thanks, Lena Fontaine",privacy,neutral
+CONV-00095,ACC-008,2026-07-17,support_ticket,"Hello, Our admin time went down a lot since we rolled out the app. Thanks team! Cheers, Bram Müller",praise,positive
+CONV-00096,ACC-020,2026-07-18,support_ticket,"Hi Jo, Can reps record in Dutch and still get the summary in English for the manager? Thanks, Emma Janssens",language,neutral
+CONV-00097,ACC-010,2026-07-18,support_ticket,"Hi team, The iPhone app freezes when I try to edit a note. You can call me on +32 482 47 46 41. Wout Jacobs",mobile_bugs,negative
+CONV-00098,ACC-008,2026-07-18,cs_call_note,"Hi team, Our admin time went down a lot since we rolled out the app. Thanks team! Cheers, Pieter Laurent",praise,positive
+CONV-00099,ACC-023,2026-07-18,in_app_chat,"Good morning, Do you support German dialects? Our Bavarian reps struggle a bit. Thanks, Sarah Mertens",language,neutral
+CONV-00100,ACC-023,2026-07-19,support_ticket,"Our VP asked if we can see trends across all visit notes, not just per rep. Thanks, Nina Müller",manager_reporting,neutral
+CONV-00101,ACC-011,2026-07-19,support_ticket,"Hello, Do you have a DPA we can sign? Works council wants to review the tool. You can call me on +32 491 67 42 42. Jonas Dubois",privacy,neutral
+CONV-00102,ACC-019,2026-07-19,support_ticket,"Hi Lisa, How does pricing work if we add another business unit? Best regards, Nina Müller (nina.müller@ironbridge.example)",billing_seats,neutral
+CONV-00103,ACC-026,2026-07-20,support_ticket,"Hi team, Our VP asked if we can see trends across all visit notes, not just per rep. Cheers, Camille Fontaine",manager_reporting,neutral
+CONV-00104,ACC-003,2026-07-20,support_ticket,"Hi Jo, The transcription misses a lot of product names, especially our part numbers. Best regards, Jan De Smet (jan.desmet@vandermeer.example)",transcription,negative
+CONV-00105,ACC-001,2026-07-21,cs_call_note,"Hi Jo, The HubSpot sync failed again for three of my reps. Can you check what is going on? Thanks, Nina Becker",crm_sync,negative
+CONV-00106,ACC-028,2026-07-21,in_app_chat,"Hi Jo, Mixed Dutch and English in one recording gives strange summaries. Any tips? Best regards, Claire Mertens (claire.mertens@mosan.example)",language,neutral
+CONV-00107,ACC-011,2026-07-21,support_ticket,"Hello, The iPhone app freezes when I try to edit a note. You can call me on +32 482 98 33 77. Claire Maes",mobile_bugs,negative
+CONV-00108,ACC-024,2026-07-21,cs_call_note,"Hi team, Is there an offline mode? Half of our visits are in plants with no coverage. You can call me on +32 475 75 21 96. Pieter Becker",offline,negative
+CONV-00109,ACC-010,2026-07-22,in_app_chat,The Android app drains the battery very fast during long drives. You can call me on +32 496 92 54 36. Julie Wagner,mobile_bugs,negative
+CONV-00110,ACC-024,2026-07-22,support_ticket,"Hello, Just wanted to say the reps love the meeting prep, it saves them a lot of time. Best regards, Claire Müller (claire.müller@rivage.example)",praise,positive
+CONV-00111,ACC-010,2026-07-22,cs_call_note,"How do I add new users and assign them to the right team? Best regards, Julie Fontaine (julie.fontaine@polaris.example)",onboarding,neutral
+CONV-00112,ACC-021,2026-07-23,cs_call_note,"Hi team, The Android app drains the battery very fast during long drives. Cheers, Sarah Maes",mobile_bugs,negative
+CONV-00113,ACC-025,2026-07-23,in_app_chat,"Good morning, Our admin time went down a lot since we rolled out the app. Thanks team! You can call me on +32 475 79 72 40. Wout Wagner",praise,positive
+CONV-00114,ACC-021,2026-07-23,cs_call_note,"Good morning, Sync to HubSpot takes hours instead of minutes. Managers can't see this week's visits. You can call me on +32 470 50 88 49. Sarah Claes",crm_sync,negative
+CONV-00115,ACC-028,2026-07-23,in_app_chat,"Hi Jo, Is it possible to export all visit insights to Excel or Power BI? Best regards, Julie Willems (julie.willems@mosan.example)",manager_reporting,neutral
+CONV-00116,ACC-002,2026-07-23,in_app_chat,"Can you send the invoice for Q3 again? Finance can't find it. Thanks, Jan Peeters",billing_seats,neutral
+CONV-00117,ACC-024,2026-07-24,cs_call_note,"Hello, Just wanted to say the reps love the meeting prep, it saves them a lot of time. Cheers, Koen Fontaine",praise,positive
+CONV-00118,ACC-011,2026-07-24,cs_call_note,"Hello, We have 12 new reps starting next month. Can you run a training session for them?",onboarding,neutral
+CONV-00119,ACC-024,2026-07-24,cs_call_note,"Hi Wout, Great job on the last update, the summaries are much better now. You can call me on +32 471 79 30 69. Anna Fontaine",praise,positive
+CONV-00120,ACC-029,2026-07-24,cs_call_note,"Hi team, Our VP asked if we can see trends across all visit notes, not just per rep. Thanks, Anna Mertens",manager_reporting,neutral
+CONV-00121,ACC-023,2026-07-25,cs_call_note,"Hi Lisa, Can customer names be removed automatically from the transcripts? You can call me on +32 491 86 16 65. Bram De Smet",privacy,neutral
+CONV-00122,ACC-009,2026-07-25,cs_call_note,The app crashed in a basement with no network and the whole visit note was gone. You can call me on +32 473 83 80 22. Koen Janssens,offline,negative
+CONV-00123,ACC-002,2026-07-25,in_app_chat,"Hi Lisa, The iPhone app freezes when I try to edit a note. Cheers, Claire Wagner",mobile_bugs,negative
+CONV-00124,ACC-025,2026-07-26,support_ticket,"Hi team, Some summaries leave out the next steps the rep clearly mentioned in the recording. Thanks, Sofie Maes",transcription,negative
+CONV-00125,ACC-008,2026-07-26,in_app_chat,How do I add new users and assign them to the right team? You can call me on +32 488 22 10 42. Jonas Jacobs,onboarding,neutral
+CONV-00126,ACC-011,2026-07-26,support_ticket,"Good morning, Great job on the last update, the summaries are much better now. Best regards, Chloé Wagner (chloé.wagner@lumen.example)",praise,positive
+CONV-00127,ACC-018,2026-07-26,in_app_chat,"Hi Lisa, We want to reduce the number of seats at renewal, several reps don't use it. Best regards, Sofie Lambert (sofie.lambert@halcyon.example)",billing_seats,neutral
+CONV-00128,ACC-008,2026-07-26,cs_call_note,"Hello, How does pricing work if we add another business unit? You can call me on +32 480 49 25 60. Koen Peeters",billing_seats,neutral
+CONV-00129,ACC-010,2026-07-27,cs_call_note,"Hi team, Our VP asked if we can see trends across all visit notes, not just per rep. You can call me on +32 492 41 32 24. Bram Schmidt",manager_reporting,neutral
+CONV-00130,ACC-018,2026-07-27,cs_call_note,"Hi team, Mixed French and English in one recording gives strange summaries. Any tips? Best regards, Thomas Peeters (thomas.peeters@halcyon.example)",language,neutral
+CONV-00131,ACC-006,2026-07-27,support_ticket,Our legal team asks where the recordings are stored and for how long. You can call me on +32 488 96 13 95. Felix Lambert,privacy,neutral
+CONV-00132,ACC-015,2026-07-27,support_ticket,Can we get a dashboard per region showing competitor mentions?,manager_reporting,neutral
+CONV-00133,ACC-008,2026-07-27,cs_call_note,"Good morning, Visit notes are not showing up in Salesforce since yesterday. Our reps are logging everything twice now.",crm_sync,negative
+CONV-00134,ACC-010,2026-07-27,cs_call_note,"Hello, Is it possible to export all visit insights to Excel or Power BI?",manager_reporting,neutral
+CONV-00135,ACC-014,2026-07-27,support_ticket,"Hi Lisa, Great job on the last update, the summaries are much better now. You can call me on +32 496 92 47 14. Thomas Claes",praise,positive
+CONV-00136,ACC-008,2026-07-27,support_ticket,Some summaries leave out the next steps the rep clearly mentioned in the recording.,transcription,negative
+CONV-00137,ACC-014,2026-07-28,in_app_chat,"Hello, Our VP asked if we can see trends across all visit notes, not just per rep. Cheers, Pieter Müller",manager_reporting,neutral
+CONV-00138,ACC-023,2026-07-28,support_ticket,"Hi Wout, The Android app drains the battery very fast during long drives. Best regards, Claire Janssens (claire.janssens@castellan.example)",mobile_bugs,negative
+CONV-00139,ACC-002,2026-07-28,cs_call_note,"Hi team, The iPhone app freezes when I try to edit a note. Best regards, Felix Fontaine (felix.fontaine@brightline.example)",mobile_bugs,negative
+CONV-00140,ACC-023,2026-07-29,support_ticket,"Hi team, We keep getting a sync error on custom fields in HubSpot. Is there a fix planned? You can call me on +32 485 66 33 34. Wout Fontaine",crm_sync,negative
+CONV-00141,ACC-002,2026-07-29,support_ticket,"Hi team, Can we get a dashboard per region showing competitor mentions? Best regards, Lena Janssens (lena.janssens@brightline.example)",manager_reporting,neutral
+CONV-00142,ACC-018,2026-07-29,cs_call_note,"Hello, The transcription misses a lot of product names, especially our part numbers. You can call me on +32 487 55 29 56. Jonas Dubois",transcription,negative
+CONV-00143,ACC-024,2026-07-29,support_ticket,"Good morning, The transcription misses a lot of product names, especially our part numbers. Cheers, Julie Mertens",transcription,negative
+CONV-00144,ACC-010,2026-07-30,cs_call_note,"Hi Jo, Do you have a DPA we can sign? Works council wants to review the tool. Cheers, Julie De Smet",privacy,neutral
+CONV-00145,ACC-014,2026-07-30,support_ticket,"Hello, Is it possible to export all visit insights to Excel or Power BI? Thanks, Anna Wagner",manager_reporting,neutral
+CONV-00146,ACC-001,2026-07-30,cs_call_note,"The follow-up email drafts are a big hit with the team. Best regards, Thomas Janssens (thomas.janssens@northwind.example)",praise,positive
+CONV-00147,ACC-027,2026-07-30,support_ticket,"We have 12 new reps starting next month. Can you run a training session for them? Thanks, Anna Maes",onboarding,neutral
+CONV-00148,ACC-024,2026-07-30,in_app_chat,"Hi team, Our VP asked if we can see trends across all visit notes, not just per rep. Best regards, Lukas Maes (lukas.maes@rivage.example)",manager_reporting,neutral
+CONV-00149,ACC-010,2026-07-30,in_app_chat,"Hello, How do I add new users and assign them to the right team? Cheers, Pieter Fontaine",onboarding,neutral
+CONV-00150,ACC-007,2026-07-30,cs_call_note,"Can reps record in Dutch and still get the summary in English for the manager? Best regards, Nina Claes (nina.claes@meridian.example)",language,neutral
+CONV-00151,ACC-029,2026-07-31,support_ticket,Our admin time went down a lot since we rolled out the app. Thanks team!,praise,positive
+CONV-00152,ACC-025,2026-07-31,support_ticket,"Good morning, Just wanted to say the reps love the meeting prep, it saves them a lot of time. Cheers, Thomas Becker",praise,positive
+CONV-00153,ACC-018,2026-08-01,cs_call_note,"Hi Lisa, Mixed French and English in one recording gives strange summaries. Any tips? Best regards, Marc Mertens (marc.mertens@halcyon.example)",language,neutral
+CONV-00154,ACC-021,2026-08-02,support_ticket,"Good morning, Our admin time went down a lot since we rolled out the app. Thanks team! You can call me on +32 478 56 68 68. Marc Becker",praise,positive
+CONV-00155,ACC-019,2026-08-02,support_ticket,"Hello, Sync to HubSpot takes hours instead of minutes. Managers can't see this week's visits. You can call me on +32 476 74 85 24. Marc Lambert",crm_sync,negative
+CONV-00156,ACC-028,2026-08-02,cs_call_note,"The Android app drains the battery very fast during long drives. Thanks, Sofie Maes",mobile_bugs,negative
+CONV-00157,ACC-024,2026-08-03,cs_call_note,"Hi Jo, Where can I find a short guide to share with new users? Cheers, Wout Janssens",onboarding,neutral
+CONV-00158,ACC-006,2026-08-03,in_app_chat,"Our legal team asks where the recordings are stored and for how long. Cheers, Chloé Maes",privacy,neutral
+CONV-00159,ACC-017,2026-08-03,support_ticket,"Our VP asked if we can see trends across all visit notes, not just per rep. Thanks, Julie Becker",manager_reporting,neutral
+CONV-00160,ACC-028,2026-08-04,support_ticket,"Can customer names be removed automatically from the transcripts? Cheers, Camille Maes",privacy,neutral
+CONV-00161,ACC-001,2026-08-06,cs_call_note,"Can we get a dashboard per region showing competitor mentions? Cheers, Sofie Willems",manager_reporting,neutral
+CONV-00162,ACC-007,2026-08-06,support_ticket,Our admin time went down a lot since we rolled out the app. Thanks team!,praise,positive
+CONV-00163,ACC-027,2026-08-07,cs_call_note,"Hello, The app crashed in a basement with no network and the whole visit note was gone.",offline,negative
+CONV-00164,ACC-002,2026-08-07,support_ticket,"Hello, Visit notes are not showing up in HubSpot since yesterday. Our reps are logging everything twice now. You can call me on +32 471 59 13 74. Emma Peeters",crm_sync,negative
+CONV-00165,ACC-014,2026-08-07,in_app_chat,"Great job on the last update, the summaries are much better now. Best regards, Camille Dubois (camille.dubois@alder.example)",praise,positive
+CONV-00166,ACC-002,2026-08-08,support_ticket,Our admin time went down a lot since we rolled out the app. Thanks team!,praise,positive
+CONV-00167,ACC-018,2026-08-08,cs_call_note,"Hi Jo, Just wanted to say the reps love the meeting prep, it saves them a lot of time. You can call me on +32 496 21 75 93. Anna Laurent",praise,positive
+CONV-00168,ACC-010,2026-08-08,cs_call_note,"Hi team, Opportunities in Dynamics get overwritten when the note syncs. This is a serious problem for our pipeline reviews. Cheers, Pieter Becker",crm_sync,negative
+CONV-00169,ACC-028,2026-08-08,in_app_chat,"Hi team, The Dynamics sync failed again for three of my reps. Can you check what is going on? Best regards, Emma Schmidt (emma.schmidt@mosan.example)",crm_sync,negative
+CONV-00170,ACC-024,2026-08-09,support_ticket,"Hello, We have 12 new reps starting next month. Can you run a training session for them? Best regards, Koen De Smet (koen.desmet@rivage.example)",onboarding,neutral
+CONV-00171,ACC-006,2026-08-09,support_ticket,"Is it possible to export all visit insights to Excel or Power BI? Thanks, Thomas Jacobs",manager_reporting,neutral
+CONV-00172,ACC-025,2026-08-09,cs_call_note,"Hi Wout, Just wanted to say the reps love the meeting prep, it saves them a lot of time. You can call me on +32 487 57 13 36. Emma De Smet",praise,positive
+CONV-00173,ACC-002,2026-08-09,in_app_chat,"Great job on the last update, the summaries are much better now. You can call me on +32 480 32 86 75. Emma Maes",praise,positive
+CONV-00174,ACC-003,2026-08-10,cs_call_note,Where can I find a short guide to share with new users?,onboarding,neutral
+CONV-00175,ACC-021,2026-08-10,cs_call_note,"Good morning, Where can I find a short guide to share with new users? Cheers, Camille Müller",onboarding,neutral
+CONV-00176,ACC-015,2026-08-10,support_ticket,Could you help us set up the templates for our visit reports?,onboarding,neutral
+CONV-00177,ACC-026,2026-08-11,support_ticket,"Hello, The iPhone app freezes when I try to edit a note. Best regards, Emma Fontaine (emma.fontaine@granite.example)",mobile_bugs,negative
+CONV-00178,ACC-024,2026-08-11,support_ticket,"Good morning, Do you support German dialects? Our Bavarian reps struggle a bit. Cheers, Sofie Willems",language,neutral
+CONV-00179,ACC-017,2026-08-11,support_ticket,"Hello, Could you help us set up the templates for our visit reports? Thanks, Felix Claes",onboarding,neutral
+CONV-00180,ACC-001,2026-08-12,support_ticket,"Hello, We have 12 new reps starting next month. Can you run a training session for them?",onboarding,neutral
+CONV-00181,ACC-003,2026-08-13,cs_call_note,"Hi Lisa, How do I add new users and assign them to the right team? Best regards, Sarah Mertens (sarah.mertens@vandermeer.example)",onboarding,neutral
+CONV-00182,ACC-021,2026-08-14,support_ticket,"Hello, The Android app drains the battery very fast during long drives. Thanks, Marc Müller",mobile_bugs,negative
+CONV-00183,ACC-002,2026-08-14,support_ticket,"Do you support German dialects? Our Bavarian reps struggle a bit. Cheers, Pieter Müller",language,neutral
+CONV-00184,ACC-006,2026-08-14,cs_call_note,"Hi team, Opportunities in Dynamics get overwritten when the note syncs. This is a serious problem for our pipeline reviews. You can call me on +32 486 72 83 87. Claire Jacobs",crm_sync,negative
+CONV-00185,ACC-005,2026-08-14,cs_call_note,"Hello, Do you have a DPA we can sign? Works council wants to review the tool. You can call me on +32 471 17 54 18. Wout Becker",privacy,neutral
+CONV-00186,ACC-008,2026-08-14,in_app_chat,"Hi team, We have 12 new reps starting next month. Can you run a training session for them? Cheers, Chloé Fontaine",onboarding,neutral
+CONV-00187,ACC-014,2026-08-14,cs_call_note,"Hi team, We keep getting a sync error on custom fields in HubSpot. Is there a fix planned?",crm_sync,negative
+CONV-00188,ACC-028,2026-08-15,in_app_chat,"Can customer names be removed automatically from the transcripts? Thanks, Lena Lambert",privacy,neutral
+CONV-00189,ACC-002,2026-08-15,in_app_chat,"Hi team, Can we get a dashboard per region showing competitor mentions? Thanks, Jonas Schmidt",manager_reporting,neutral
+CONV-00190,ACC-007,2026-08-15,in_app_chat,"Hello, Great job on the last update, the summaries are much better now. You can call me on +32 481 51 82 30. Sofie Dubois",praise,positive
+CONV-00191,ACC-003,2026-08-16,support_ticket,"Hello, Just wanted to say the reps love the meeting prep, it saves them a lot of time.",praise,positive
+CONV-00192,ACC-027,2026-08-16,support_ticket,"Hi Lisa, Is there an offline mode? Half of our visits are in plants with no coverage.",offline,negative
+CONV-00193,ACC-023,2026-08-16,support_ticket,"Hi team, The follow-up email drafts are a big hit with the team.",praise,positive
+CONV-00194,ACC-002,2026-08-16,support_ticket,"The HubSpot sync failed again for three of my reps. Can you check what is going on? Best regards, Wout Schmidt (wout.schmidt@brightline.example)",crm_sync,negative
+CONV-00195,ACC-021,2026-08-16,in_app_chat,"Hello, Visit notes are not showing up in Salesforce since yesterday. Our reps are logging everything twice now. Thanks, Jonas Dubois",crm_sync,negative
+CONV-00196,ACC-030,2026-08-16,cs_call_note,"Hello, Do you have a DPA we can sign? Works council wants to review the tool. You can call me on +32 494 75 12 15. Nina Wagner",privacy,neutral
+CONV-00197,ACC-011,2026-08-16,in_app_chat,"Hello, Do you have a DPA we can sign? Works council wants to review the tool. Thanks, Bram Wagner",privacy,neutral
+CONV-00198,ACC-023,2026-08-17,cs_call_note,"Hi team, Where can I find a short guide to share with new users? Best regards, Anna Müller (anna.müller@castellan.example)",onboarding,neutral
+CONV-00199,ACC-026,2026-08-18,in_app_chat,"Hello, Can we get a dashboard per region showing competitor mentions?",manager_reporting,neutral
+CONV-00200,ACC-009,2026-08-18,support_ticket,"Hi Lisa, Do you support German dialects? Our Bavarian reps struggle a bit. Thanks, Thomas Schmidt",language,neutral
+CONV-00201,ACC-005,2026-08-18,cs_call_note,"Good morning, Can we get a dashboard per region showing competitor mentions? Cheers, Lukas Fontaine",manager_reporting,neutral
+CONV-00202,ACC-027,2026-08-19,in_app_chat,"Hello, Can customer names be removed automatically from the transcripts? You can call me on +32 475 75 60 21. Thomas Fontaine",privacy,neutral
+CONV-00203,ACC-026,2026-08-19,support_ticket,"The follow-up email drafts are a big hit with the team. Cheers, Bram Janssens",praise,positive
+CONV-00204,ACC-023,2026-08-19,support_ticket,"The Android app drains the battery very fast during long drives. Best regards, Camille Janssens (camille.janssens@castellan.example)",mobile_bugs,negative
+CONV-00205,ACC-012,2026-08-19,support_ticket,"Hello, Our admin time went down a lot since we rolled out the app. Thanks team!",praise,positive
+CONV-00206,ACC-028,2026-08-19,support_ticket,"Can customer names be removed automatically from the transcripts? Cheers, Jonas Laurent",privacy,neutral
+CONV-00207,ACC-010,2026-08-19,cs_call_note,"Hi team, Our VP asked if we can see trends across all visit notes, not just per rep.",manager_reporting,neutral
+CONV-00208,ACC-014,2026-08-20,support_ticket,"Hello, The app crashed in a basement with no network and the whole visit note was gone. Thanks, Felix Mertens",offline,negative
+CONV-00209,ACC-007,2026-08-20,support_ticket,"Hi team, Where can I find a short guide to share with new users? Cheers, Bram Fontaine",onboarding,neutral
+CONV-00210,ACC-024,2026-08-20,support_ticket,"Good morning, Opportunities in Dynamics get overwritten when the note syncs. This is a serious problem for our pipeline reviews. Thanks, Julie Dubois",crm_sync,negative
+CONV-00211,ACC-019,2026-08-21,cs_call_note,"Hello, Could you help us set up the templates for our visit reports? Cheers, Jonas De Smet",onboarding,neutral
+CONV-00212,ACC-026,2026-08-21,support_ticket,"How do I add new users and assign them to the right team? Thanks, Pieter Laurent",onboarding,neutral
+CONV-00213,ACC-030,2026-08-21,in_app_chat,"Good morning, Is it possible to export all visit insights to Excel or Power BI? Thanks, Nina Laurent",manager_reporting,neutral
+CONV-00214,ACC-011,2026-08-22,cs_call_note,Can reps record in Dutch and still get the summary in English for the manager?,language,neutral
+CONV-00215,ACC-030,2026-08-22,support_ticket,"Hi team, Do you support German dialects? Our Bavarian reps struggle a bit. Best regards, Bram Becker (bram.becker@lys.example)",language,neutral
+CONV-00216,ACC-007,2026-08-22,cs_call_note,"Hello, After the last update the app logs me out every day. Best regards, Julie Dubois (julie.dubois@meridian.example)",mobile_bugs,negative
+CONV-00217,ACC-009,2026-08-24,support_ticket,"Hi Wout, Accuracy is poor when reps speak with a strong accent. Can we train it on our vocabulary? You can call me on +32 493 39 61 87. Marc Wagner",transcription,negative
+CONV-00218,ACC-009,2026-08-24,support_ticket,"Hi Wout, Just wanted to say the reps love the meeting prep, it saves them a lot of time. Thanks, Pieter Wagner",praise,positive
+CONV-00219,ACC-024,2026-08-24,support_ticket,"Voice notes recorded in the car are hard to understand for the app, lots of wrong words.",transcription,negative
+CONV-00220,ACC-028,2026-08-25,in_app_chat,"The follow-up email drafts are a big hit with the team. Best regards, Bram Jacobs (bram.jacobs@mosan.example)",praise,positive
+CONV-00221,ACC-009,2026-08-25,support_ticket,"Hi team, We want to reduce the number of seats at renewal, several reps don't use it. Best regards, Pieter Jacobs (pieter.jacobs@solvic.example)",billing_seats,neutral
+CONV-00222,ACC-025,2026-08-25,in_app_chat,"Hi team, How does pricing work if we add another business unit? Thanks, Bram Lambert",billing_seats,neutral
+CONV-00223,ACC-008,2026-08-25,cs_call_note,"Hi Lisa, Can we get a dashboard per region showing competitor mentions? Thanks, Camille Schmidt",manager_reporting,neutral
+CONV-00224,ACC-007,2026-08-25,support_ticket,"Hi Lisa, Can customer names be removed automatically from the transcripts?",privacy,neutral
+CONV-00225,ACC-014,2026-08-25,support_ticket,Our French-speaking team in Wallonia wants the interface in French. Is that on the roadmap?,language,neutral
+CONV-00226,ACC-023,2026-08-25,cs_call_note,"Hi team, Visit notes are not showing up in HubSpot since yesterday. Our reps are logging everything twice now. Cheers, Koen Schmidt",crm_sync,negative
+CONV-00227,ACC-014,2026-08-26,cs_call_note,"Hi Lisa, Our VP asked if we can see trends across all visit notes, not just per rep. Cheers, Jan De Smet",manager_reporting,neutral
+CONV-00228,ACC-010,2026-08-26,cs_call_note,Do you support German dialects? Our Bavarian reps struggle a bit.,language,neutral
+CONV-00229,ACC-009,2026-08-26,support_ticket,"Good morning, Could you help us set up the templates for our visit reports? Thanks, Chloé Mertens",onboarding,neutral
+CONV-00230,ACC-024,2026-08-26,support_ticket,How do I add new users and assign them to the right team?,onboarding,neutral
+CONV-00231,ACC-014,2026-08-26,support_ticket,"Hi team, Can we get a dashboard per region showing competitor mentions? You can call me on +32 498 73 67 65. Pieter Jacobs",manager_reporting,neutral
+CONV-00232,ACC-011,2026-08-27,in_app_chat,"Hello, Can we get a dashboard per region showing competitor mentions? Cheers, Felix Laurent",manager_reporting,neutral
+CONV-00233,ACC-014,2026-08-29,support_ticket,"Can customer names be removed automatically from the transcripts? Best regards, Lukas Müller (lukas.müller@alder.example)",privacy,neutral
+CONV-00234,ACC-012,2026-08-29,cs_call_note,"Hi team, Sales managers would love a weekly overview of what customers mention most. You can call me on +32 494 60 72 93. Sofie Mertens",manager_reporting,neutral
+CONV-00235,ACC-018,2026-08-29,support_ticket,"Good morning, The follow-up email drafts are a big hit with the team.",praise,positive
+CONV-00236,ACC-012,2026-08-29,support_ticket,The Android app drains the battery very fast during long drives. You can call me on +32 491 65 38 49. Koen Fontaine,mobile_bugs,negative
+CONV-00237,ACC-008,2026-08-30,support_ticket,"Hi Wout, Could you help us set up the templates for our visit reports? Cheers, Julie Maes",onboarding,neutral
+CONV-00238,ACC-003,2026-08-30,cs_call_note,"Hi Wout, Just wanted to say the reps love the meeting prep, it saves them a lot of time. Cheers, Anna Fontaine",praise,positive
+CONV-00239,ACC-010,2026-08-30,in_app_chat,"Hello, The app crashed in a basement with no network and the whole visit note was gone.",offline,negative
+CONV-00240,ACC-011,2026-08-31,support_ticket,"Good morning, The follow-up email drafts are a big hit with the team. Thanks, Marc Becker",praise,positive
+CONV-00241,ACC-005,2026-08-31,support_ticket,"Good morning, The iPhone app freezes when I try to edit a note. Best regards, Nina Peeters (nina.peeters@ostend.example)",mobile_bugs,negative
+CONV-00242,ACC-006,2026-08-31,support_ticket,"Hello, Is there an offline mode? Half of our visits are in plants with no coverage.",offline,negative
+CONV-00243,ACC-005,2026-09-01,cs_call_note,"Hi team, The follow-up email drafts are a big hit with the team. You can call me on +32 478 43 16 44. Lukas De Smet",praise,positive
+CONV-00244,ACC-020,2026-09-01,support_ticket,"Hello, The follow-up email drafts are a big hit with the team. Cheers, Bram Dubois",praise,positive
+CONV-00245,ACC-030,2026-09-01,in_app_chat,"Hi team, Our admin time went down a lot since we rolled out the app. Thanks team! Thanks, Lena Willems",praise,positive
+CONV-00246,ACC-012,2026-09-02,in_app_chat,Is there an offline mode? Half of our visits are in plants with no coverage.,offline,negative
+CONV-00247,ACC-020,2026-09-02,in_app_chat,"Could you help us set up the templates for our visit reports? Cheers, Sarah Dubois",onboarding,neutral
+CONV-00248,ACC-024,2026-09-02,support_ticket,"Hi team, The Android app drains the battery very fast during long drives. Cheers, Nina Müller",mobile_bugs,negative
+CONV-00249,ACC-008,2026-09-02,cs_call_note,"Good morning, How do I add new users and assign them to the right team? You can call me on +32 478 24 60 68. Anna Fontaine",onboarding,neutral
+CONV-00250,ACC-007,2026-09-02,cs_call_note,"Hello, After the last update the app logs me out every day. You can call me on +32 473 77 82 32. Lena Peeters",mobile_bugs,negative
+CONV-00251,ACC-010,2026-09-02,in_app_chat,"Hello, Is there an offline mode? Half of our visits are in plants with no coverage. Best regards, Sofie Claes (sofie.claes@polaris.example)",offline,negative
+CONV-00252,ACC-007,2026-09-03,support_ticket,"Hi team, Our French-speaking team in Wallonia wants the interface in French. Is that on the roadmap?",language,neutral
+CONV-00253,ACC-014,2026-09-04,support_ticket,"Hello, The follow-up email drafts are a big hit with the team. Cheers, Bram Fontaine",praise,positive
+CONV-00254,ACC-005,2026-09-04,in_app_chat,"Good morning, Mixed German and English in one recording gives strange summaries. Any tips? Best regards, Thomas Willems (thomas.willems@ostend.example)",language,neutral
+CONV-00255,ACC-018,2026-09-04,cs_call_note,"Good morning, Do you have a DPA we can sign? Works council wants to review the tool. Thanks, Felix Janssens",privacy,neutral
+CONV-00256,ACC-023,2026-09-05,support_ticket,"Our admin time went down a lot since we rolled out the app. Thanks team! Thanks, Marc Schmidt",praise,positive
+CONV-00257,ACC-020,2026-09-05,cs_call_note,"Hello, The app crashed in a basement with no network and the whole visit note was gone.",offline,negative
+CONV-00258,ACC-011,2026-09-05,in_app_chat,"Hi Wout, The Android app drains the battery very fast during long drives.",mobile_bugs,negative
+CONV-00259,ACC-024,2026-09-06,in_app_chat,"Hi team, Can we get a dashboard per region showing competitor mentions?",manager_reporting,neutral
+CONV-00260,ACC-027,2026-09-06,support_ticket,"Hi Wout, Is it possible to export all visit insights to Excel or Power BI? Cheers, Camille Mertens",manager_reporting,neutral
+CONV-00261,ACC-008,2026-09-06,cs_call_note,"Just wanted to say the reps love the meeting prep, it saves them a lot of time.",praise,positive
+CONV-00262,ACC-026,2026-09-07,cs_call_note,"Hi Lisa, Just wanted to say the reps love the meeting prep, it saves them a lot of time. Thanks, Lena Willems",praise,positive
+CONV-00263,ACC-014,2026-09-07,cs_call_note,"Our admin time went down a lot since we rolled out the app. Thanks team! Best regards, Nina Peeters (nina.peeters@alder.example)",praise,positive
+CONV-00264,ACC-023,2026-09-07,support_ticket,"Hi team, Is there an offline mode? Half of our visits are in plants with no coverage. You can call me on +32 496 98 40 92. Jan Wagner",offline,negative
+CONV-00265,ACC-021,2026-09-07,cs_call_note,"Good morning, Can we get a dashboard per region showing competitor mentions? Cheers, Lukas Peeters",manager_reporting,neutral
+CONV-00266,ACC-030,2026-09-07,support_ticket,"Hi Jo, Our VP asked if we can see trends across all visit notes, not just per rep. Thanks, Chloé Wagner",manager_reporting,neutral
+CONV-00267,ACC-028,2026-09-07,support_ticket,"Good morning, The transcription misses a lot of product names, especially our part numbers. Thanks, Emma Dubois",transcription,negative
+CONV-00268,ACC-021,2026-09-08,in_app_chat,"Good morning, Accuracy is poor when reps speak with a strong accent. Can we train it on our vocabulary? Thanks, Sofie De Smet",transcription,negative
+CONV-00269,ACC-027,2026-09-08,support_ticket,"Hi team, We keep getting a sync error on custom fields in Dynamics. Is there a fix planned? Best regards, Camille De Smet (camille.desmet@hollis.example)",crm_sync,negative
+CONV-00270,ACC-015,2026-09-08,support_ticket,"Great job on the last update, the summaries are much better now. Best regards, Sofie Becker (sofie.becker@brabant.example)",praise,positive
+CONV-00271,ACC-014,2026-09-09,cs_call_note,"Hi team, Just wanted to say the reps love the meeting prep, it saves them a lot of time.",praise,positive
+CONV-00272,ACC-023,2026-09-09,in_app_chat,"Hello, We are reviewing all our sales tools before the renewal. Can you share usage numbers per rep? You can call me on +32 470 56 61 13. Nina Claes",billing_seats,neutral
+CONV-00273,ACC-027,2026-09-09,cs_call_note,"Hello, Just wanted to say the reps love the meeting prep, it saves them a lot of time.",praise,positive
+CONV-00274,ACC-018,2026-09-09,support_ticket,"Good morning, Our admin time went down a lot since we rolled out the app. Thanks team! Cheers, Thomas Schmidt",praise,positive
+CONV-00275,ACC-007,2026-09-09,support_ticket,Opportunities in Salesforce get overwritten when the note syncs. This is a serious problem for our pipeline reviews. You can call me on +32 474 16 34 22. Anna Schmidt,crm_sync,negative
+CONV-00276,ACC-025,2026-09-10,support_ticket,We have 12 new reps starting next month. Can you run a training session for them? You can call me on +32 477 54 33 65. Marc Claes,onboarding,neutral
+CONV-00277,ACC-019,2026-09-11,cs_call_note,"Hi team, The HubSpot sync failed again for three of my reps. Can you check what is going on? You can call me on +32 474 97 85 33. Lukas Dubois",crm_sync,negative
+CONV-00278,ACC-005,2026-09-11,support_ticket,"Hi Jo, Just wanted to say the reps love the meeting prep, it saves them a lot of time. Cheers, Wout Müller",praise,positive
+CONV-00279,ACC-017,2026-09-12,cs_call_note,"Hi Wout, Our French-speaking team in Wallonia wants the interface in French. Is that on the roadmap? You can call me on +32 489 73 30 97. Lena Mertens",language,neutral
+CONV-00280,ACC-007,2026-09-12,cs_call_note,"Hi team, Voice notes recorded in the car are hard to understand for the app, lots of wrong words. Cheers, Bram Müller",transcription,negative
+CONV-00281,ACC-001,2026-09-13,support_ticket,"Hello, Is it possible to export all visit insights to Excel or Power BI? Cheers, Claire Becker",manager_reporting,neutral
+CONV-00282,ACC-002,2026-09-14,support_ticket,"Good morning, Just wanted to say the reps love the meeting prep, it saves them a lot of time. Thanks, Anna Laurent",praise,positive
+CONV-00283,ACC-009,2026-09-14,cs_call_note,"Hi Wout, Great job on the last update, the summaries are much better now. Cheers, Lena Dubois",praise,positive
+CONV-00284,ACC-027,2026-09-14,support_ticket,"Hi team, Some summaries leave out the next steps the rep clearly mentioned in the recording. You can call me on +32 495 28 88 12. Chloé Becker",transcription,negative
+CONV-00285,ACC-024,2026-09-14,cs_call_note,"Hi team, Some summaries leave out the next steps the rep clearly mentioned in the recording. You can call me on +32 480 30 20 47. Jonas Lambert",transcription,negative
+CONV-00286,ACC-027,2026-09-15,in_app_chat,"Hi team, We want to reduce the number of seats at renewal, several reps don't use it. Thanks, Jonas Lambert",billing_seats,neutral
+CONV-00287,ACC-010,2026-09-16,support_ticket,"Our VP asked if we can see trends across all visit notes, not just per rep. Cheers, Julie Laurent",manager_reporting,neutral
+CONV-00288,ACC-008,2026-09-16,in_app_chat,"Good morning, Can we get a dashboard per region showing competitor mentions? Cheers, Jonas Müller",manager_reporting,neutral
+CONV-00289,ACC-007,2026-09-16,support_ticket,"Hi Wout, Just wanted to say the reps love the meeting prep, it saves them a lot of time. Cheers, Jonas Müller",praise,positive
+CONV-00290,ACC-027,2026-09-16,cs_call_note,"Hi team, Do you support German dialects? Our Bavarian reps struggle a bit. You can call me on +32 480 63 34 41. Thomas Fontaine",language,neutral
+CONV-00291,ACC-002,2026-09-17,in_app_chat,"We have 12 new reps starting next month. Can you run a training session for them? Best regards, Lena Wagner (lena.wagner@brightline.example)",onboarding,neutral
+CONV-00292,ACC-003,2026-09-18,support_ticket,"Hi Wout, Our legal team asks where the recordings are stored and for how long. Cheers, Lena Willems",privacy,neutral
+CONV-00293,ACC-018,2026-09-18,support_ticket,"Hi Jo, Do you support German dialects? Our Bavarian reps struggle a bit. You can call me on +32 485 97 66 98. Jonas Maes",language,neutral
+CONV-00294,ACC-008,2026-09-18,cs_call_note,"The follow-up email drafts are a big hit with the team. Cheers, Julie Dubois",praise,positive
+CONV-00295,ACC-005,2026-09-18,in_app_chat,"Hello, Sales managers would love a weekly overview of what customers mention most. Best regards, Sofie Fontaine (sofie.fontaine@ostend.example)",manager_reporting,neutral
+CONV-00296,ACC-021,2026-09-18,in_app_chat,"Hi team, Do you support German dialects? Our Bavarian reps struggle a bit. You can call me on +32 495 86 72 11. Lena Schmidt",language,neutral
+CONV-00297,ACC-017,2026-09-18,cs_call_note,"Hi Jo, Just wanted to say the reps love the meeting prep, it saves them a lot of time. Thanks, Chloé Wagner",praise,positive
+CONV-00298,ACC-023,2026-09-18,in_app_chat,"Hello, Can we get a dashboard per region showing competitor mentions? Thanks, Anna Peeters",manager_reporting,neutral
+CONV-00299,ACC-006,2026-09-19,cs_call_note,"Hi team, We are reviewing all our sales tools before the renewal. Can you share usage numbers per rep? Cheers, Claire Claes",billing_seats,neutral
+CONV-00300,ACC-028,2026-09-19,support_ticket,"Can reps record in Dutch and still get the summary in English for the manager? Best regards, Felix Peeters (felix.peeters@mosan.example)",language,neutral
+CONV-00301,ACC-017,2026-09-19,cs_call_note,"Hi Wout, We have 12 new reps starting next month. Can you run a training session for them? You can call me on +32 490 44 76 94. Thomas Dubois",onboarding,neutral
+CONV-00302,ACC-015,2026-09-20,cs_call_note,"Hello, Can reps record in French and still get the summary in English for the manager? You can call me on +32 497 43 65 94. Anna Wagner",language,neutral
+CONV-00303,ACC-011,2026-09-20,support_ticket,"Opportunities in Dynamics get overwritten when the note syncs. This is a serious problem for our pipeline reviews. Thanks, Anna Dubois",crm_sync,negative
+CONV-00304,ACC-025,2026-09-20,cs_call_note,"Sales managers would love a weekly overview of what customers mention most. Cheers, Nina Müller",manager_reporting,neutral
+CONV-00305,ACC-021,2026-09-21,support_ticket,"The Android app drains the battery very fast during long drives. Best regards, Bram Lambert (bram.lambert@nordkap.example)",mobile_bugs,negative
+CONV-00306,ACC-003,2026-09-22,in_app_chat,"Good morning, The iPhone app freezes when I try to edit a note. You can call me on +32 490 21 36 46. Lena Jacobs",mobile_bugs,negative
+CONV-00307,ACC-006,2026-09-22,support_ticket,"Hi team, Voice notes recorded in the car are hard to understand for the app, lots of wrong words.",transcription,negative
+CONV-00308,ACC-011,2026-09-22,support_ticket,"Hi Lisa, Do you have a DPA we can sign? Works council wants to review the tool.",privacy,neutral
+CONV-00309,ACC-018,2026-09-24,support_ticket,"Hi Wout, Can you send the invoice for Q3 again? Finance can't find it.",billing_seats,neutral
+CONV-00310,ACC-003,2026-09-24,support_ticket,Do you support German dialects? Our Bavarian reps struggle a bit. You can call me on +32 486 43 72 68. Jan Maes,language,neutral
+CONV-00311,ACC-007,2026-09-25,support_ticket,"Hi Jo, After the last update the app logs me out every day. Best regards, Julie Laurent (julie.laurent@meridian.example)",mobile_bugs,negative
+CONV-00312,ACC-023,2026-09-25,support_ticket,"Good morning, How do I add new users and assign them to the right team? You can call me on +32 494 52 22 31. Sarah Mertens",onboarding,neutral
+CONV-00313,ACC-007,2026-09-25,in_app_chat,"Good morning, Our admin time went down a lot since we rolled out the app. Thanks team! Best regards, Koen Becker (koen.becker@meridian.example)",praise,positive
+CONV-00314,ACC-002,2026-09-26,support_ticket,"Hello, We are reviewing all our sales tools before the renewal. Can you share usage numbers per rep? Cheers, Sofie Fontaine",billing_seats,neutral
+CONV-00315,ACC-024,2026-09-26,cs_call_note,"Hi Jo, Our admin time went down a lot since we rolled out the app. Thanks team! You can call me on +32 478 53 84 74. Sofie Lambert",praise,positive
+CONV-00316,ACC-011,2026-09-27,support_ticket,"Hi team, Is it possible to export all visit insights to Excel or Power BI?",manager_reporting,neutral
+CONV-00317,ACC-020,2026-09-27,support_ticket,"Hello, Our French-speaking team in Wallonia wants the interface in French. Is that on the roadmap? Best regards, Bram Fontaine (bram.fontaine@verdant.example)",language,neutral
+CONV-00318,ACC-024,2026-09-27,support_ticket,"Hi team, Can you send the invoice for Q3 again? Finance can't find it. You can call me on +32 481 10 74 68. Nina Janssens",billing_seats,neutral
+CONV-00319,ACC-029,2026-09-28,support_ticket,"The iPhone app freezes when I try to edit a note. Cheers, Lena Laurent",mobile_bugs,negative
+CONV-00320,ACC-009,2026-09-28,cs_call_note,"Hi team, Can we get a dashboard per region showing competitor mentions? Cheers, Pieter Wagner",manager_reporting,neutral
+CONV-00321,ACC-003,2026-09-29,cs_call_note,"Hi Wout, Voice notes recorded in the car are hard to understand for the app, lots of wrong words.",transcription,negative
+CONV-00322,ACC-025,2026-09-29,support_ticket,"Hi team, Great job on the last update, the summaries are much better now. You can call me on +32 470 95 95 32. Wout De Smet",praise,positive
+CONV-00323,ACC-027,2026-09-29,cs_call_note,"Good morning, Our admin time went down a lot since we rolled out the app. Thanks team! Cheers, Jan Claes",praise,positive
+CONV-00324,ACC-012,2026-09-29,support_ticket,"Good morning, Our admin time went down a lot since we rolled out the app. Thanks team! Best regards, Chloé Jacobs (chloé.jacobs@scheldt.example)",praise,positive
+CONV-00325,ACC-005,2026-09-30,support_ticket,"Hi Wout, Our French-speaking team in Wallonia wants the interface in French. Is that on the roadmap?",language,neutral
+CONV-00326,ACC-027,2026-09-30,cs_call_note,"Hi team, Our VP asked if we can see trends across all visit notes, not just per rep. Cheers, Sarah Müller",manager_reporting,neutral
+CONV-00327,ACC-026,2026-09-30,support_ticket,"Hello, Sales managers would love a weekly overview of what customers mention most. You can call me on +32 496 87 42 36. Thomas Janssens",manager_reporting,neutral
+CONV-00328,ACC-024,2026-09-30,support_ticket,"Good morning, Our admin time went down a lot since we rolled out the app. Thanks team! Thanks, Felix Mertens",praise,positive
+CONV-00329,ACC-012,2026-09-30,support_ticket,"Good morning, Where can I find a short guide to share with new users? You can call me on +32 486 17 12 74. Koen Claes",onboarding,neutral
+CONV-00330,ACC-017,2026-10-01,support_ticket,"Hi team, The iPhone app freezes when I try to edit a note.",mobile_bugs,negative
+CONV-00331,ACC-025,2026-10-01,support_ticket,"Hi Wout, How do I add new users and assign them to the right team?",onboarding,neutral
+CONV-00332,ACC-024,2026-10-01,support_ticket,"Sales managers would love a weekly overview of what customers mention most. Best regards, Koen Mertens (koen.mertens@rivage.example)",manager_reporting,neutral
+CONV-00333,ACC-021,2026-10-02,support_ticket,"Hi team, Is it possible to export all visit insights to Excel or Power BI?",manager_reporting,neutral
+CONV-00334,ACC-028,2026-10-02,in_app_chat,"Is there an offline mode? Half of our visits are in plants with no coverage. Thanks, Pieter Mertens",offline,negative
+CONV-00335,ACC-027,2026-10-02,in_app_chat,"Our admin time went down a lot since we rolled out the app. Thanks team! Cheers, Jan Peeters",praise,positive
+CONV-00336,ACC-020,2026-10-02,cs_call_note,"Good morning, Accuracy is poor when reps speak with a strong accent. Can we train it on our vocabulary? You can call me on +32 491 83 47 93. Pieter Wagner",transcription,negative
+CONV-00337,ACC-030,2026-10-02,cs_call_note,"Hi team, Our admin time went down a lot since we rolled out the app. Thanks team! Best regards, Julie Maes (julie.maes@lys.example)",praise,positive
+CONV-00338,ACC-025,2026-10-02,support_ticket,"Hello, The app crashed in a basement with no network and the whole visit note was gone. Cheers, Sofie Claes",offline,negative
+CONV-00339,ACC-017,2026-10-02,in_app_chat,"Hi team, How do I add new users and assign them to the right team? You can call me on +32 474 62 84 88. Camille Dubois",onboarding,neutral
+CONV-00340,ACC-019,2026-10-03,support_ticket,"Hi Jo, Our admin time went down a lot since we rolled out the app. Thanks team! Best regards, Anna Janssens (anna.janssens@ironbridge.example)",praise,positive
+CONV-00341,ACC-025,2026-10-03,cs_call_note,"Hi team, We have 12 new reps starting next month. Can you run a training session for them? You can call me on +32 486 40 17 60. Anna Mertens",onboarding,neutral
+CONV-00342,ACC-012,2026-10-03,support_ticket,"Hi team, Great job on the last update, the summaries are much better now.",praise,positive
+CONV-00343,ACC-011,2026-10-03,support_ticket,"Hello, Our admin time went down a lot since we rolled out the app. Thanks team! Best regards, Julie Mertens (julie.mertens@lumen.example)",praise,positive
+CONV-00344,ACC-006,2026-10-03,cs_call_note,"Hi team, Our legal team asks where the recordings are stored and for how long.",privacy,neutral
+CONV-00345,ACC-011,2026-10-04,support_ticket,"Our admin time went down a lot since we rolled out the app. Thanks team! Thanks, Sofie Laurent",praise,positive
+CONV-00346,ACC-014,2026-10-04,cs_call_note,"Hi Wout, Can reps record in German and still get the summary in English for the manager? Thanks, Sarah Willems",language,neutral
+CONV-00347,ACC-021,2026-10-04,support_ticket,"Hi Lisa, Our admin time went down a lot since we rolled out the app. Thanks team!",praise,positive
+CONV-00348,ACC-004,2026-10-05,support_ticket,"Hello, Voice notes recorded in the car are hard to understand for the app, lots of wrong words. Cheers, Julie Laurent",transcription,negative
+CONV-00349,ACC-024,2026-10-05,cs_call_note,"Hi team, Opportunities in Salesforce get overwritten when the note syncs. This is a serious problem for our pipeline reviews.",crm_sync,negative
+CONV-00350,ACC-020,2026-10-05,support_ticket,"Good morning, The iPhone app freezes when I try to edit a note. Thanks, Lukas Laurent",mobile_bugs,negative
+CONV-00351,ACC-014,2026-10-06,cs_call_note,"Hi Wout, Our French-speaking team in Wallonia wants the interface in French. Is that on the roadmap? Cheers, Pieter Jacobs",language,neutral
+CONV-00352,ACC-002,2026-10-06,cs_call_note,"Good morning, Our admin time went down a lot since we rolled out the app. Thanks team!",praise,positive
+CONV-00353,ACC-002,2026-10-06,cs_call_note,Where can I find a short guide to share with new users?,onboarding,neutral
+CONV-00354,ACC-004,2026-10-06,cs_call_note,"Hi Wout, How do I add new users and assign them to the right team? Best regards, Thomas Peeters (thomas.peeters@kestrel.example)",onboarding,neutral
+CONV-00355,ACC-024,2026-10-06,cs_call_note,"Hi Lisa, Reps often have no signal at customer sites. The recording is lost when the connection drops. You can call me on +32 485 86 58 80. Sofie Jacobs",offline,negative
+CONV-00356,ACC-004,2026-10-07,support_ticket,"Hello, Just wanted to say the reps love the meeting prep, it saves them a lot of time. You can call me on +32 497 41 59 50. Lena Becker",praise,positive
+CONV-00357,ACC-006,2026-10-07,support_ticket,"Hi team, Voice notes recorded in the car are hard to understand for the app, lots of wrong words. Thanks, Jan Laurent",transcription,negative
+CONV-00358,ACC-007,2026-10-07,cs_call_note,"Hi team, Sales managers would love a weekly overview of what customers mention most. Cheers, Felix Wagner",manager_reporting,neutral
+CONV-00359,ACC-025,2026-10-07,support_ticket,"Good morning, Our VP asked if we can see trends across all visit notes, not just per rep.",manager_reporting,neutral
+CONV-00360,ACC-006,2026-10-08,in_app_chat,"Hello, The follow-up email drafts are a big hit with the team.",praise,positive
+CONV-00361,ACC-028,2026-10-08,cs_call_note,"Hello, The transcription misses a lot of product names, especially our part numbers. You can call me on +32 477 37 40 42. Jonas Mertens",transcription,negative
+CONV-00362,ACC-025,2026-10-08,support_ticket,"Hello, Can you send the invoice for Q3 again? Finance can't find it. Best regards, Camille Janssens (camille.janssens@zephyr.example)",billing_seats,neutral
+CONV-00363,ACC-008,2026-10-08,in_app_chat,"Hi team, The follow-up email drafts are a big hit with the team. Cheers, Sofie De Smet",praise,positive
+CONV-00364,ACC-006,2026-10-08,support_ticket,Sync to Dynamics takes hours instead of minutes. Managers can't see this week's visits. You can call me on +32 486 15 92 21. Thomas Schmidt,crm_sync,negative
+CONV-00365,ACC-005,2026-10-08,support_ticket,"Accuracy is poor when reps speak with a strong accent. Can we train it on our vocabulary? Thanks, Julie Becker",transcription,negative
+CONV-00366,ACC-025,2026-10-09,cs_call_note,Can we get a dashboard per region showing competitor mentions? You can call me on +32 474 23 74 34. Emma Maes,manager_reporting,neutral
+CONV-00367,ACC-006,2026-10-09,support_ticket,"Hello, The follow-up email drafts are a big hit with the team. Best regards, Felix Mertens (felix.mertens@helix.example)",praise,positive
+CONV-00368,ACC-012,2026-10-09,support_ticket,"Hello, How do I add new users and assign them to the right team? Cheers, Emma Claes",onboarding,neutral
+CONV-00369,ACC-009,2026-10-10,cs_call_note,"Sync to Dynamics takes hours instead of minutes. Managers can't see this week's visits. Cheers, Julie Becker",crm_sync,negative
+CONV-00370,ACC-030,2026-10-10,support_ticket,"Accuracy is poor when reps speak with a strong accent. Can we train it on our vocabulary? Cheers, Emma Müller",transcription,negative
+CONV-00371,ACC-019,2026-10-10,cs_call_note,Can you send the invoice for Q3 again? Finance can't find it.,billing_seats,neutral
+CONV-00372,ACC-028,2026-10-10,cs_call_note,"Can customer names be removed automatically from the transcripts? Thanks, Lukas Willems",privacy,neutral
+CONV-00373,ACC-009,2026-10-11,cs_call_note,Can we get a dashboard per region showing competitor mentions?,manager_reporting,neutral
+CONV-00374,ACC-004,2026-10-11,in_app_chat,"Hello, Is it possible to export all visit insights to Excel or Power BI? Cheers, Bram Jacobs",manager_reporting,neutral
+CONV-00375,ACC-005,2026-10-11,in_app_chat,"Hi Lisa, Could you help us set up the templates for our visit reports? You can call me on +32 496 24 33 14. Nina Laurent",onboarding,neutral
+CONV-00376,ACC-010,2026-10-11,cs_call_note,"Good morning, The iPhone app freezes when I try to edit a note.",mobile_bugs,negative
+CONV-00377,ACC-012,2026-10-11,in_app_chat,"Good morning, Our legal team asks where the recordings are stored and for how long. Best regards, Wout Peeters (wout.peeters@scheldt.example)",privacy,neutral
+CONV-00378,ACC-007,2026-10-11,support_ticket,"Hello, Could you help us set up the templates for our visit reports? Thanks, Nina Müller",onboarding,neutral
+CONV-00379,ACC-023,2026-10-12,support_ticket,"Good morning, We are reviewing all our sales tools before the renewal. Can you share usage numbers per rep? Cheers, Camille De Smet",billing_seats,neutral
+CONV-00380,ACC-005,2026-10-12,in_app_chat,"Hi team, We keep getting a sync error on custom fields in HubSpot. Is there a fix planned? Thanks, Lukas Peeters",crm_sync,negative
+CONV-00381,ACC-002,2026-10-12,cs_call_note,"The follow-up email drafts are a big hit with the team. Best regards, Jonas Claes (jonas.claes@brightline.example)",praise,positive
+CONV-00382,ACC-012,2026-10-12,support_ticket,"Hi Wout, Do you have a DPA we can sign? Works council wants to review the tool. You can call me on +32 496 11 82 29. Sofie Lambert",privacy,neutral
+CONV-00383,ACC-026,2026-10-12,in_app_chat,"Good morning, Just wanted to say the reps love the meeting prep, it saves them a lot of time.",praise,positive
+CONV-00384,ACC-019,2026-10-12,in_app_chat,"Hi Lisa, How does pricing work if we add another business unit?",billing_seats,neutral
+CONV-00385,ACC-004,2026-10-12,support_ticket,"Hi team, We keep getting a sync error on custom fields in Salesforce. Is there a fix planned?",crm_sync,negative
+CONV-00386,ACC-001,2026-10-13,cs_call_note,"Hi team, The transcription misses a lot of product names, especially our part numbers. Best regards, Jan Dubois (jan.dubois@northwind.example)",transcription,negative
+CONV-00387,ACC-021,2026-10-13,in_app_chat,"Hi team, The Salesforce sync failed again for three of my reps. Can you check what is going on? Thanks, Jonas Jacobs",crm_sync,negative
+CONV-00388,ACC-018,2026-10-13,support_ticket,After the last update the app logs me out every day.,mobile_bugs,negative
+CONV-00389,ACC-013,2026-10-13,support_ticket,Where can I find a short guide to share with new users? You can call me on +32 479 69 69 43. Koen Becker,onboarding,neutral
+CONV-00390,ACC-004,2026-10-13,in_app_chat,"We keep getting a sync error on custom fields in Dynamics. Is there a fix planned? Cheers, Bram Becker",crm_sync,negative
+CONV-00391,ACC-009,2026-10-13,cs_call_note,"Good morning, Do you have a DPA we can sign? Works council wants to review the tool. You can call me on +32 498 12 17 65. Thomas Mertens",privacy,neutral
+CONV-00392,ACC-014,2026-10-14,support_ticket,"Where can I find a short guide to share with new users? Thanks, Thomas Lambert",onboarding,negative
+CONV-00393,ACC-013,2026-10-15,support_ticket,"Hello, How do I add new users and assign them to the right team?",onboarding,neutral
+CONV-00394,ACC-028,2026-10-15,support_ticket,"Good morning, Our VP asked if we can see trends across all visit notes, not just per rep. You can call me on +32 477 29 23 45. Koen Schmidt",manager_reporting,neutral
+CONV-00395,ACC-001,2026-10-15,support_ticket,"Hi Wout, Accuracy is poor when reps speak with a strong accent. Can we train it on our vocabulary? Thanks, Thomas Fontaine",transcription,negative
+CONV-00396,ACC-012,2026-10-15,in_app_chat,"Good morning, The iPhone app freezes when I try to edit a note. Thanks, Claire Willems",mobile_bugs,negative
+CONV-00397,ACC-003,2026-10-15,support_ticket,"Hi Jo, How do I add new users and assign them to the right team? Cheers, Claire Fontaine",onboarding,neutral
+CONV-00398,ACC-006,2026-10-16,cs_call_note,"Hello, Is there an offline mode? Half of our visits are in plants with no coverage.",offline,negative
+CONV-00399,ACC-029,2026-10-16,support_ticket,"Hi team, Sales managers would love a weekly overview of what customers mention most. Cheers, Felix De Smet",manager_reporting,neutral
+CONV-00400,ACC-001,2026-10-16,support_ticket,"Hi Lisa, Our VP asked if we can see trends across all visit notes, not just per rep. Cheers, Camille Maes",manager_reporting,neutral
+CONV-00401,ACC-023,2026-10-17,cs_call_note,"Hello, Just wanted to say the reps love the meeting prep, it saves them a lot of time.",praise,positive
+CONV-00402,ACC-002,2026-10-17,support_ticket,"Hi Lisa, Is there an offline mode? Half of our visits are in plants with no coverage. Best regards, Jan Müller (jan.müller@brightline.example)",offline,negative
+CONV-00403,ACC-025,2026-10-17,support_ticket,"Good morning, Our French-speaking team in Wallonia wants the interface in French. Is that on the roadmap? You can call me on +32 486 71 11 25. Wout Jacobs",language,neutral
+CONV-00404,ACC-026,2026-10-17,in_app_chat,"Hi team, Accuracy is poor when reps speak with a strong accent. Can we train it on our vocabulary? You can call me on +32 480 93 54 47. Thomas Mertens",transcription,negative
+CONV-00405,ACC-002,2026-10-18,in_app_chat,"Hi Wout, Sales managers would love a weekly overview of what customers mention most. Thanks, Claire Janssens",manager_reporting,neutral
+CONV-00406,ACC-026,2026-10-18,support_ticket,"Hi Wout, Is it possible to export all visit insights to Excel or Power BI? Best regards, Sofie Maes (sofie.maes@granite.example)",manager_reporting,neutral
+CONV-00407,ACC-008,2026-10-19,cs_call_note,The follow-up email drafts are a big hit with the team.,praise,positive
+CONV-00408,ACC-015,2026-10-19,support_ticket,"The Android app drains the battery very fast during long drives. Best regards, Marc Becker (marc.becker@brabant.example)",mobile_bugs,negative
+CONV-00409,ACC-002,2026-10-19,in_app_chat,"Hi Jo, Is it possible to export all visit insights to Excel or Power BI? You can call me on +32 476 52 41 19. Jonas Peeters",manager_reporting,neutral
+CONV-00410,ACC-023,2026-10-19,support_ticket,"Hello, Where can I find a short guide to share with new users? Best regards, Bram Schmidt (bram.schmidt@castellan.example)",onboarding,neutral
+CONV-00411,ACC-022,2026-10-20,support_ticket,"Can reps record in Dutch and still get the summary in English for the manager? Best regards, Bram Mertens (bram.mertens@bellwether.example)",language,neutral
+CONV-00412,ACC-008,2026-10-20,support_ticket,"Hi Jo, Where can I find a short guide to share with new users? Thanks, Claire Wagner",onboarding,neutral
+CONV-00413,ACC-024,2026-10-21,in_app_chat,"Good morning, Visit notes are not showing up in HubSpot since yesterday. Our reps are logging everything twice now. Best regards, Felix Mertens (felix.mertens@rivage.example)",crm_sync,negative
+CONV-00414,ACC-023,2026-10-21,cs_call_note,Is it possible to export all visit insights to Excel or Power BI?,manager_reporting,neutral
+CONV-00415,ACC-018,2026-10-21,in_app_chat,The iPhone app freezes when I try to edit a note.,mobile_bugs,negative
+CONV-00416,ACC-022,2026-10-22,support_ticket,"Good morning, We keep getting a sync error on custom fields in Salesforce. Is there a fix planned?",crm_sync,negative
+CONV-00417,ACC-003,2026-10-22,support_ticket,"Hello, Just wanted to say the reps love the meeting prep, it saves them a lot of time.",praise,positive
+CONV-00418,ACC-022,2026-10-22,support_ticket,"Our legal team asks where the recordings are stored and for how long. Cheers, Thomas Dubois",privacy,neutral
+CONV-00419,ACC-024,2026-10-22,support_ticket,"After the last update the app logs me out every day. Cheers, Camille Becker",mobile_bugs,negative
+CONV-00420,ACC-021,2026-10-22,support_ticket,"Good morning, Voice notes recorded in the car are hard to understand for the app, lots of wrong words. Cheers, Claire Dubois",transcription,negative
+CONV-00421,ACC-023,2026-10-22,support_ticket,"Hi team, The HubSpot sync failed again for three of my reps. Can you check what is going on? Best regards, Lena Claes (lena.claes@castellan.example)",crm_sync,negative
+CONV-00422,ACC-001,2026-10-23,cs_call_note,"Hi team, Can reps record in Dutch and still get the summary in English for the manager? Thanks, Wout Lambert",language,negative
+CONV-00423,ACC-005,2026-10-23,support_ticket,"Good morning, We keep getting a sync error on custom fields in Salesforce. Is there a fix planned?",crm_sync,negative
+CONV-00424,ACC-028,2026-10-24,cs_call_note,"Good morning, The follow-up email drafts are a big hit with the team. Thanks, Pieter Laurent",praise,positive
+CONV-00425,ACC-027,2026-10-24,support_ticket,"Hi Lisa, The iPhone app freezes when I try to edit a note. Best regards, Koen Claes (koen.claes@hollis.example)",mobile_bugs,negative
+CONV-00426,ACC-018,2026-10-25,in_app_chat,"Good morning, Sync to Dynamics takes hours instead of minutes. Managers can't see this week's visits.",crm_sync,negative
+CONV-00427,ACC-024,2026-10-25,support_ticket,"Hello, We keep getting a sync error on custom fields in HubSpot. Is there a fix planned? Thanks, Julie Laurent",crm_sync,negative
+CONV-00428,ACC-027,2026-10-25,in_app_chat,"Good morning, Our VP asked if we can see trends across all visit notes, not just per rep. Best regards, Pieter Müller (pieter.müller@hollis.example)",manager_reporting,negative
+CONV-00429,ACC-017,2026-10-25,in_app_chat,Can we get a dashboard per region showing competitor mentions?,manager_reporting,neutral
+CONV-00430,ACC-024,2026-10-25,cs_call_note,"Hello, We are reviewing all our sales tools before the renewal. Can you share usage numbers per rep? You can call me on +32 492 58 56 74. Chloé Fontaine",billing_seats,negative
+CONV-00431,ACC-022,2026-10-25,support_ticket,Where can I find a short guide to share with new users? You can call me on +32 491 96 53 46. Thomas Wagner,onboarding,neutral
+CONV-00432,ACC-013,2026-10-25,support_ticket,"Hi Wout, Sync to Dynamics takes hours instead of minutes. Managers can't see this week's visits. Best regards, Sarah Lambert (sarah.lambert@corvid.example)",crm_sync,negative
+CONV-00433,ACC-022,2026-10-25,cs_call_note,"Good morning, Can reps record in Dutch and still get the summary in English for the manager? Thanks, Sarah Fontaine",language,neutral
+CONV-00434,ACC-011,2026-10-26,support_ticket,"Hello, The transcription misses a lot of product names, especially our part numbers. Best regards, Jonas Janssens (jonas.janssens@lumen.example)",transcription,negative
+CONV-00435,ACC-030,2026-10-26,support_ticket,"Hi Wout, Do you support German dialects? Our Bavarian reps struggle a bit. Cheers, Nina Lambert",language,neutral
+CONV-00436,ACC-021,2026-10-26,cs_call_note,"Can we get a dashboard per region showing competitor mentions? Cheers, Felix De Smet",manager_reporting,neutral
+CONV-00437,ACC-022,2026-10-26,in_app_chat,"Hi team, Do you support German dialects? Our Bavarian reps struggle a bit. You can call me on +32 490 58 92 89. Chloé Schmidt",language,neutral
+CONV-00438,ACC-005,2026-10-26,support_ticket,"Our VP asked if we can see trends across all visit notes, not just per rep. You can call me on +32 471 69 60 56. Felix Janssens",manager_reporting,neutral
+CONV-00439,ACC-019,2026-10-26,support_ticket,"Hi team, The Android app drains the battery very fast during long drives. You can call me on +32 482 68 23 30. Wout Lambert",mobile_bugs,negative
+CONV-00440,ACC-028,2026-10-27,support_ticket,"Hi team, Visit notes are not showing up in Salesforce since yesterday. Our reps are logging everything twice now. You can call me on +32 487 69 86 25. Emma Janssens",crm_sync,negative
+CONV-00441,ACC-027,2026-10-27,support_ticket,"Hi Lisa, Sales managers would love a weekly overview of what customers mention most.",manager_reporting,negative
+CONV-00442,ACC-021,2026-10-27,support_ticket,"The transcription misses a lot of product names, especially our part numbers. Best regards, Julie Müller (julie.müller@nordkap.example)",transcription,negative
+CONV-00443,ACC-005,2026-10-27,support_ticket,"Good morning, We have 12 new reps starting next month. Can you run a training session for them? Best regards, Wout Müller (wout.müller@ostend.example)",onboarding,negative
+CONV-00444,ACC-018,2026-10-27,in_app_chat,"Hello, We are reviewing all our sales tools before the renewal. Can you share usage numbers per rep?",billing_seats,neutral
+CONV-00445,ACC-013,2026-10-27,support_ticket,"How do I add new users and assign them to the right team? Thanks, Emma Becker",onboarding,neutral
+CONV-00446,ACC-013,2026-10-27,in_app_chat,"Hi Jo, We are reviewing all our sales tools before the renewal. Can you share usage numbers per rep? Best regards, Pieter Müller (pieter.müller@corvid.example)",billing_seats,neutral
+CONV-00447,ACC-004,2026-10-27,support_ticket,"Hi Wout, Could you help us set up the templates for our visit reports? Thanks, Wout Schmidt",onboarding,neutral
+CONV-00448,ACC-013,2026-10-28,cs_call_note,"Hello, Do you support German dialects? Our Bavarian reps struggle a bit. Thanks, Nina Mertens",language,neutral
+CONV-00449,ACC-018,2026-10-28,cs_call_note,"Hi team, Just wanted to say the reps love the meeting prep, it saves them a lot of time. Cheers, Felix Fontaine",praise,positive
+CONV-00450,ACC-005,2026-10-28,support_ticket,"Good morning, Opportunities in Salesforce get overwritten when the note syncs. This is a serious problem for our pipeline reviews.",crm_sync,negative
+CONV-00451,ACC-006,2026-10-29,cs_call_note,"Hi Lisa, Is there an offline mode? Half of our visits are in plants with no coverage. Best regards, Jonas Becker (jonas.becker@helix.example)",offline,negative
+CONV-00452,ACC-027,2026-10-29,support_ticket,"Hello, Voice notes recorded in the car are hard to understand for the app, lots of wrong words.",transcription,negative
+CONV-00453,ACC-027,2026-10-29,cs_call_note,"Good morning, Opportunities in Dynamics get overwritten when the note syncs. This is a serious problem for our pipeline reviews. Cheers, Sarah Schmidt",crm_sync,negative
+CONV-00454,ACC-025,2026-10-29,support_ticket,"Where can I find a short guide to share with new users? Cheers, Thomas Becker",onboarding,neutral
+CONV-00455,ACC-009,2026-10-30,in_app_chat,"Good morning, Some summaries leave out the next steps the rep clearly mentioned in the recording. Cheers, Pieter Schmidt",transcription,negative
+CONV-00456,ACC-026,2026-10-30,cs_call_note,"Good morning, Our legal team asks where the recordings are stored and for how long. Thanks, Sofie Wagner",privacy,neutral
+CONV-00457,ACC-005,2026-10-30,support_ticket,"Hi team, We keep getting a sync error on custom fields in HubSpot. Is there a fix planned? Best regards, Jonas Claes (jonas.claes@ostend.example)",crm_sync,negative
+CONV-00458,ACC-004,2026-10-30,cs_call_note,"Hi Lisa, How do I add new users and assign them to the right team? You can call me on +32 483 48 24 48. Thomas Janssens",onboarding,neutral
+CONV-00459,ACC-029,2026-10-31,support_ticket,"Hi team, Do you have a DPA we can sign? Works council wants to review the tool. Best regards, Lukas Jacobs (lukas.jacobs@fjord.example)",privacy,neutral
+CONV-00460,ACC-026,2026-10-31,support_ticket,"Hi team, Our French-speaking team in Wallonia wants the interface in French. Is that on the roadmap? Cheers, Chloé Maes",language,neutral
+CONV-00461,ACC-005,2026-10-31,in_app_chat,"Hello, We want to reduce the number of seats at renewal, several reps don't use it. Cheers, Claire De Smet",billing_seats,negative
+CONV-00462,ACC-024,2026-10-31,in_app_chat,"Hi Lisa, How do I add new users and assign them to the right team? Cheers, Bram Fontaine",onboarding,neutral
+CONV-00463,ACC-010,2026-10-31,support_ticket,"Good morning, Where can I find a short guide to share with new users? You can call me on +32 485 75 52 60. Camille Fontaine",onboarding,neutral
+CONV-00464,ACC-024,2026-11-01,in_app_chat,"Good morning, The app crashed in a basement with no network and the whole visit note was gone.",offline,negative
+CONV-00465,ACC-024,2026-11-01,cs_call_note,"Good morning, The transcription misses a lot of product names, especially our part numbers. Best regards, Pieter Lambert (pieter.lambert@rivage.example)",transcription,negative
+CONV-00466,ACC-012,2026-11-01,in_app_chat,"Good morning, Our French-speaking team in Wallonia wants the interface in French. Is that on the roadmap? Thanks, Marc Claes",language,negative
+CONV-00467,ACC-020,2026-11-01,cs_call_note,"Hello, Sales managers would love a weekly overview of what customers mention most. Best regards, Lena Fontaine (lena.fontaine@verdant.example)",manager_reporting,neutral
+CONV-00468,ACC-016,2026-11-02,in_app_chat,After the last update the app logs me out every day.,mobile_bugs,negative
+CONV-00469,ACC-010,2026-11-02,support_ticket,Can you send the invoice for Q3 again? Finance can't find it. You can call me on +32 488 68 43 84. Thomas Claes,billing_seats,neutral
+CONV-00470,ACC-010,2026-11-02,in_app_chat,"Hi Jo, Great job on the last update, the summaries are much better now. Cheers, Sarah Schmidt",praise,positive
+CONV-00471,ACC-014,2026-11-02,cs_call_note,Do you support German dialects? Our Bavarian reps struggle a bit.,language,negative
+CONV-00472,ACC-021,2026-11-02,in_app_chat,"Can we get a dashboard per region showing competitor mentions? Best regards, Nina Mertens (nina.mertens@nordkap.example)",manager_reporting,negative
+CONV-00473,ACC-022,2026-11-02,support_ticket,"Good morning, How do I add new users and assign them to the right team?",onboarding,neutral
+CONV-00474,ACC-016,2026-11-02,support_ticket,"Hello, Our French-speaking team in Wallonia wants the interface in French. Is that on the roadmap? You can call me on +32 476 13 29 17. Jonas Janssens",language,neutral
+CONV-00475,ACC-024,2026-11-03,cs_call_note,We are reviewing all our sales tools before the renewal. Can you share usage numbers per rep? You can call me on +32 483 16 34 77. Pieter Maes,billing_seats,negative
+CONV-00476,ACC-028,2026-11-03,cs_call_note,"Hi Jo, Where can I find a short guide to share with new users? You can call me on +32 482 12 12 79. Sarah Maes",onboarding,neutral
+CONV-00477,ACC-007,2026-11-03,support_ticket,"Hi team, Can you send the invoice for Q3 again? Finance can't find it. Thanks, Sofie Maes",billing_seats,neutral
+CONV-00478,ACC-004,2026-11-03,in_app_chat,"Hi Wout, Is there an offline mode? Half of our visits are in plants with no coverage. Best regards, Koen Mertens (koen.mertens@kestrel.example)",offline,negative
+CONV-00479,ACC-004,2026-11-03,support_ticket,"Hello, Accuracy is poor when reps speak with a strong accent. Can we train it on our vocabulary? Cheers, Jan Dubois",transcription,negative
+CONV-00480,ACC-003,2026-11-03,support_ticket,"We have 12 new reps starting next month. Can you run a training session for them? Best regards, Koen Claes (koen.claes@vandermeer.example)",onboarding,neutral
+CONV-00481,ACC-016,2026-11-03,support_ticket,The iPhone app freezes when I try to edit a note. You can call me on +32 495 45 96 63. Jan Willems,mobile_bugs,negative
+CONV-00482,ACC-018,2026-11-04,in_app_chat,"Do you have a DPA we can sign? Works council wants to review the tool. Cheers, Emma Mertens",privacy,neutral
+CONV-00483,ACC-020,2026-11-04,support_ticket,"Hi Jo, Could you help us set up the templates for our visit reports? Thanks, Nina Maes",onboarding,neutral
+CONV-00484,ACC-002,2026-11-04,cs_call_note,"Hi team, Is it possible to export all visit insights to Excel or Power BI? Best regards, Koen Dubois (koen.dubois@brightline.example)",manager_reporting,neutral
+CONV-00485,ACC-026,2026-11-04,in_app_chat,"Hi team, The iPhone app freezes when I try to edit a note. Thanks, Pieter Janssens",mobile_bugs,negative
+CONV-00486,ACC-022,2026-11-04,in_app_chat,"Hello, Our French-speaking team in Wallonia wants the interface in French. Is that on the roadmap? You can call me on +32 498 54 17 38. Felix Fontaine",language,neutral
+CONV-00487,ACC-006,2026-11-04,cs_call_note,"Hi Wout, Could you help us set up the templates for our visit reports? You can call me on +32 471 68 18 34. Wout De Smet",onboarding,neutral
+CONV-00488,ACC-020,2026-11-05,in_app_chat,"Hi Jo, Do you have a DPA we can sign? Works council wants to review the tool. Best regards, Marc Jacobs (marc.jacobs@verdant.example)",privacy,neutral
+CONV-00489,ACC-022,2026-11-05,in_app_chat,"Good morning, Our legal team asks where the recordings are stored and for how long. Best regards, Bram Becker (bram.becker@bellwether.example)",privacy,neutral
+CONV-00490,ACC-018,2026-11-05,in_app_chat,"Hi Jo, How does pricing work if we add another business unit? You can call me on +32 487 92 32 97. Chloé De Smet",billing_seats,neutral
+CONV-00491,ACC-022,2026-11-05,cs_call_note,"Hello, We have 12 new reps starting next month. Can you run a training session for them? Thanks, Claire Schmidt",onboarding,neutral
+CONV-00492,ACC-005,2026-11-06,cs_call_note,"Hi team, The Dynamics sync failed again for three of my reps. Can you check what is going on? Thanks, Marc Schmidt",crm_sync,negative
+CONV-00493,ACC-006,2026-11-07,cs_call_note,"Hi team, Our VP asked if we can see trends across all visit notes, not just per rep. Thanks, Lukas Peeters",manager_reporting,neutral
+CONV-00494,ACC-017,2026-11-07,support_ticket,"Hello, Where can I find a short guide to share with new users?",onboarding,neutral
+CONV-00495,ACC-028,2026-11-08,in_app_chat,"Hello, We have 12 new reps starting next month. Can you run a training session for them? Thanks, Sarah Müller",onboarding,neutral
+CONV-00496,ACC-030,2026-11-08,cs_call_note,"Hello, Some summaries leave out the next steps the rep clearly mentioned in the recording. Cheers, Sarah Peeters",transcription,negative
+CONV-00497,ACC-018,2026-11-08,support_ticket,"Hi Wout, Is there an offline mode? Half of our visits are in plants with no coverage. Cheers, Jan Schmidt",offline,negative
+CONV-00498,ACC-009,2026-11-08,support_ticket,"How do I add new users and assign them to the right team? Thanks, Camille Laurent",onboarding,neutral
+CONV-00499,ACC-016,2026-11-09,cs_call_note,"Hello, The Android app drains the battery very fast during long drives. Best regards, Julie Janssens (julie.janssens@tidewater.example)",mobile_bugs,negative
+CONV-00500,ACC-030,2026-11-09,support_ticket,"Hi Wout, The app crashed in a basement with no network and the whole visit note was gone. You can call me on +32 489 74 31 71. Jan Schmidt",offline,negative
+CONV-00501,ACC-024,2026-11-09,support_ticket,Visit notes are not showing up in Salesforce since yesterday. Our reps are logging everything twice now. You can call me on +32 491 21 46 79. Marc Jacobs,crm_sync,negative
+CONV-00502,ACC-007,2026-11-09,support_ticket,"Good morning, The follow-up email drafts are a big hit with the team.",praise,positive
+CONV-00503,ACC-028,2026-11-09,cs_call_note,"Hi team, The transcription misses a lot of product names, especially our part numbers. You can call me on +32 481 48 19 19. Marc Lambert",transcription,negative
+CONV-00504,ACC-029,2026-11-09,cs_call_note,"Hello, Great job on the last update, the summaries are much better now. You can call me on +32 474 35 48 22. Chloé De Smet",praise,positive
+CONV-00505,ACC-030,2026-11-10,support_ticket,"Hi Wout, We are reviewing all our sales tools before the renewal. Can you share usage numbers per rep? You can call me on +32 498 60 63 80. Lena Claes",billing_seats,negative
+CONV-00506,ACC-016,2026-11-10,support_ticket,"Is it possible to export all visit insights to Excel or Power BI? Best regards, Wout Jacobs (wout.jacobs@tidewater.example)",manager_reporting,neutral
+CONV-00507,ACC-025,2026-11-10,support_ticket,"Hi team, The follow-up email drafts are a big hit with the team. Cheers, Jonas Mertens",praise,positive
+CONV-00508,ACC-025,2026-11-10,in_app_chat,"Good morning, Is there an offline mode? Half of our visits are in plants with no coverage.",offline,negative
+CONV-00509,ACC-009,2026-11-10,cs_call_note,"Can you send the invoice for Q3 again? Finance can't find it. Best regards, Chloé Müller (chloé.müller@solvic.example)",billing_seats,neutral
+CONV-00510,ACC-014,2026-11-10,cs_call_note,"Hi Lisa, Do you have a DPA we can sign? Works council wants to review the tool. Cheers, Koen Müller",privacy,neutral
+CONV-00511,ACC-004,2026-11-10,support_ticket,"Hi team, We keep getting a sync error on custom fields in Dynamics. Is there a fix planned? You can call me on +32 475 89 88 82. Bram Lambert",crm_sync,negative
+CONV-00512,ACC-002,2026-11-10,cs_call_note,"How do I add new users and assign them to the right team? Thanks, Camille De Smet",onboarding,neutral
+CONV-00513,ACC-014,2026-11-11,support_ticket,"Hi Wout, Can you send the invoice for Q3 again? Finance can't find it. Best regards, Chloé Becker (chloé.becker@alder.example)",billing_seats,neutral
+CONV-00514,ACC-029,2026-11-11,support_ticket,"Hi Lisa, Our French-speaking team in Wallonia wants the interface in French. Is that on the roadmap? You can call me on +32 494 60 48 11. Felix Schmidt",language,neutral
+CONV-00515,ACC-014,2026-11-11,support_ticket,The Android app drains the battery very fast during long drives. You can call me on +32 472 37 70 88. Claire Mertens,mobile_bugs,negative
+CONV-00516,ACC-027,2026-11-11,support_ticket,"Hi Jo, The iPhone app freezes when I try to edit a note. Cheers, Jonas Becker",mobile_bugs,negative
+CONV-00517,ACC-015,2026-11-11,support_ticket,"Good morning, We are reviewing all our sales tools before the renewal. Can you share usage numbers per rep? Best regards, Anna Janssens (anna.janssens@brabant.example)",billing_seats,neutral
+CONV-00518,ACC-020,2026-11-11,support_ticket,"Hi team, Where can I find a short guide to share with new users? You can call me on +32 472 13 14 56. Jonas Müller",onboarding,neutral
+CONV-00519,ACC-023,2026-11-12,in_app_chat,"Good morning, The iPhone app freezes when I try to edit a note. You can call me on +32 497 81 55 45. Lena Janssens",mobile_bugs,negative
+CONV-00520,ACC-015,2026-11-12,cs_call_note,"Hello, Do you support German dialects? Our Bavarian reps struggle a bit.",language,neutral
+CONV-00521,ACC-013,2026-11-13,support_ticket,"Good morning, We are reviewing all our sales tools before the renewal. Can you share usage numbers per rep? Best regards, Lukas Peeters (lukas.peeters@corvid.example)",billing_seats,neutral
+CONV-00522,ACC-018,2026-11-13,cs_call_note,"Hi Wout, Where can I find a short guide to share with new users? Thanks, Jan Maes",onboarding,neutral
+CONV-00523,ACC-008,2026-11-13,cs_call_note,"Good morning, Voice notes recorded in the car are hard to understand for the app, lots of wrong words. Thanks, Lukas Janssens",transcription,negative
+CONV-00524,ACC-022,2026-11-13,in_app_chat,"Hi Lisa, Where can I find a short guide to share with new users? You can call me on +32 488 56 11 24. Julie Janssens",onboarding,neutral
+CONV-00525,ACC-004,2026-11-14,support_ticket,"Hi Jo, Can reps record in French and still get the summary in English for the manager?",language,neutral
+CONV-00526,ACC-003,2026-11-14,support_ticket,Our French-speaking team in Wallonia wants the interface in French. Is that on the roadmap?,language,neutral
+CONV-00527,ACC-017,2026-11-14,in_app_chat,"Good morning, Our legal team asks where the recordings are stored and for how long. You can call me on +32 492 46 58 29. Chloé Janssens",privacy,neutral
+CONV-00528,ACC-004,2026-11-15,in_app_chat,"Our admin time went down a lot since we rolled out the app. Thanks team! Cheers, Wout Willems",praise,positive
+CONV-00529,ACC-027,2026-11-15,support_ticket,"Hi team, After the last update the app logs me out every day.",mobile_bugs,negative
+CONV-00530,ACC-006,2026-11-16,cs_call_note,"Great job on the last update, the summaries are much better now. You can call me on +32 493 97 68 42. Camille Willems",praise,positive
+CONV-00531,ACC-017,2026-11-16,cs_call_note,"Good morning, How does pricing work if we add another business unit? Thanks, Pieter Dubois",billing_seats,neutral
+CONV-00532,ACC-024,2026-11-16,in_app_chat,"Hi team, Sales managers would love a weekly overview of what customers mention most.",manager_reporting,neutral
+CONV-00533,ACC-013,2026-11-17,in_app_chat,"Good morning, The iPhone app freezes when I try to edit a note. You can call me on +32 475 91 56 96. Felix Claes",mobile_bugs,negative
+CONV-00534,ACC-002,2026-11-17,support_ticket,"Hi Lisa, The follow-up email drafts are a big hit with the team. Best regards, Jonas Claes (jonas.claes@brightline.example)",praise,positive
+CONV-00535,ACC-030,2026-11-17,cs_call_note,"Hello, Sync to Salesforce takes hours instead of minutes. Managers can't see this week's visits. Cheers, Chloé De Smet",crm_sync,negative
+CONV-00536,ACC-007,2026-11-17,cs_call_note,How do I add new users and assign them to the right team? You can call me on +32 498 56 12 56. Lena Wagner,onboarding,neutral
+CONV-00537,ACC-027,2026-11-17,support_ticket,Do you support German dialects? Our Bavarian reps struggle a bit.,language,neutral
+CONV-00538,ACC-003,2026-11-18,support_ticket,"Hello, Our French-speaking team in Wallonia wants the interface in French. Is that on the roadmap? You can call me on +32 494 73 73 80. Julie Fontaine",language,neutral
+CONV-00539,ACC-026,2026-11-18,support_ticket,"Hello, Could you help us set up the templates for our visit reports? Best regards, Chloé Laurent (chloé.laurent@granite.example)",onboarding,neutral
+CONV-00540,ACC-021,2026-11-18,cs_call_note,"Good morning, Where can I find a short guide to share with new users? Thanks, Camille De Smet",onboarding,neutral
+CONV-00541,ACC-023,2026-11-18,cs_call_note,Sales managers would love a weekly overview of what customers mention most. You can call me on +32 495 39 56 43. Nina De Smet,manager_reporting,neutral
+CONV-00542,ACC-014,2026-11-18,cs_call_note,"Hi team, How does pricing work if we add another business unit? Cheers, Wout Lambert",billing_seats,negative
+CONV-00543,ACC-013,2026-11-19,support_ticket,How do I add new users and assign them to the right team?,onboarding,neutral
+CONV-00544,ACC-022,2026-11-19,support_ticket,"Hi Jo, We have 12 new reps starting next month. Can you run a training session for them? You can call me on +32 489 56 77 42. Lukas Claes",onboarding,neutral
+CONV-00545,ACC-005,2026-11-19,support_ticket,"Hello, Our legal team asks where the recordings are stored and for how long. Best regards, Lukas Müller (lukas.müller@ostend.example)",privacy,neutral
+CONV-00546,ACC-015,2026-11-19,support_ticket,"Good morning, We have 12 new reps starting next month. Can you run a training session for them? Cheers, Camille Janssens",onboarding,neutral
+CONV-00547,ACC-013,2026-11-20,support_ticket,"Can we get a dashboard per region showing competitor mentions? Thanks, Sofie Willems",manager_reporting,neutral
+CONV-00548,ACC-007,2026-11-20,support_ticket,"Visit notes are not showing up in Dynamics since yesterday. Our reps are logging everything twice now. Best regards, Lukas Jacobs (lukas.jacobs@meridian.example)",crm_sync,negative
+CONV-00549,ACC-021,2026-11-20,cs_call_note,"Hi team, Can customer names be removed automatically from the transcripts? Thanks, Lukas Fontaine",privacy,neutral
+CONV-00550,ACC-007,2026-11-20,cs_call_note,"Hi team, Can reps record in Dutch and still get the summary in English for the manager? Best regards, Marc Müller (marc.müller@meridian.example)",language,neutral
+CONV-00551,ACC-008,2026-11-21,support_ticket,The app crashed in a basement with no network and the whole visit note was gone. You can call me on +32 494 96 50 48. Camille Fontaine,offline,negative
+CONV-00552,ACC-028,2026-11-21,in_app_chat,"Hi Jo, Where can I find a short guide to share with new users? Thanks, Nina Willems",onboarding,neutral
+CONV-00553,ACC-018,2026-11-21,support_ticket,"Hi team, Great job on the last update, the summaries are much better now. Thanks, Sarah Willems",praise,positive
+CONV-00554,ACC-015,2026-11-21,support_ticket,"Good morning, Our legal team asks where the recordings are stored and for how long. Cheers, Chloé Laurent",privacy,neutral
+CONV-00555,ACC-022,2026-11-22,support_ticket,"Hi team, Just wanted to say the reps love the meeting prep, it saves them a lot of time. You can call me on +32 489 29 68 61. Marc Schmidt",praise,positive
+CONV-00556,ACC-011,2026-11-22,support_ticket,"Can customer names be removed automatically from the transcripts? Thanks, Pieter Wagner",privacy,neutral
+CONV-00557,ACC-026,2026-11-22,in_app_chat,"Hi team, Reps often have no signal at customer sites. The recording is lost when the connection drops. Best regards, Bram Willems (bram.willems@granite.example)",offline,negative
+CONV-00558,ACC-016,2026-11-22,in_app_chat,Visit notes are not showing up in Dynamics since yesterday. Our reps are logging everything twice now. You can call me on +32 485 32 79 70. Jonas Peeters,crm_sync,negative
+CONV-00559,ACC-022,2026-11-22,cs_call_note,"Can customer names be removed automatically from the transcripts? Best regards, Emma Peeters (emma.peeters@bellwether.example)",privacy,neutral
+CONV-00560,ACC-001,2026-11-23,support_ticket,"Hello, Great job on the last update, the summaries are much better now. Cheers, Wout De Smet",praise,positive
+CONV-00561,ACC-016,2026-11-23,support_ticket,"Hi team, Some summaries leave out the next steps the rep clearly mentioned in the recording. Cheers, Pieter Becker",transcription,negative
+CONV-00562,ACC-015,2026-11-23,support_ticket,Is it possible to export all visit insights to Excel or Power BI?,manager_reporting,neutral
+CONV-00563,ACC-014,2026-11-23,support_ticket,"Hello, Reps often have no signal at customer sites. The recording is lost when the connection drops.",offline,negative
+CONV-00564,ACC-030,2026-11-24,support_ticket,"Good morning, We are reviewing all our sales tools before the renewal. Can you share usage numbers per rep? You can call me on +32 488 56 48 96. Julie Maes",billing_seats,negative
+CONV-00565,ACC-030,2026-11-24,support_ticket,"The iPhone app freezes when I try to edit a note. Best regards, Claire Becker (claire.becker@lys.example)",mobile_bugs,negative
+CONV-00566,ACC-026,2026-11-25,support_ticket,"Hello, How do I add new users and assign them to the right team? Thanks, Julie Becker",onboarding,neutral
+CONV-00567,ACC-029,2026-11-25,support_ticket,"Accuracy is poor when reps speak with a strong accent. Can we train it on our vocabulary? Thanks, Bram Müller",transcription,negative
+CONV-00568,ACC-022,2026-11-25,cs_call_note,After the last update the app logs me out every day.,mobile_bugs,negative
+CONV-00569,ACC-016,2026-11-25,support_ticket,"Hello, Some summaries leave out the next steps the rep clearly mentioned in the recording. You can call me on +32 493 25 32 65. Anna Müller",transcription,negative
+CONV-00570,ACC-018,2026-11-26,cs_call_note,"Hi team, Do you support German dialects? Our Bavarian reps struggle a bit. Thanks, Thomas Jacobs",language,neutral
+CONV-00571,ACC-022,2026-11-26,cs_call_note,"Hi Wout, Our French-speaking team in Wallonia wants the interface in French. Is that on the roadmap?",language,neutral
+CONV-00572,ACC-013,2026-11-26,in_app_chat,How do I add new users and assign them to the right team? You can call me on +32 489 56 85 80. Marc Jacobs,onboarding,neutral
+CONV-00573,ACC-001,2026-11-26,support_ticket,"Hi team, Can you send the invoice for Q3 again? Finance can't find it. Thanks, Anna Müller",billing_seats,negative
+CONV-00574,ACC-023,2026-11-27,support_ticket,"Hi team, Is there an offline mode? Half of our visits are in plants with no coverage. Thanks, Lena Dubois",offline,negative
+CONV-00575,ACC-010,2026-11-27,support_ticket,"Hi Lisa, Just wanted to say the reps love the meeting prep, it saves them a lot of time. Best regards, Lena De Smet (lena.desmet@polaris.example)",praise,positive
+CONV-00576,ACC-001,2026-11-27,support_ticket,"Good morning, Sales managers would love a weekly overview of what customers mention most. Thanks, Anna Schmidt",manager_reporting,negative
+CONV-00577,ACC-022,2026-11-28,support_ticket,"Good morning, Could you help us set up the templates for our visit reports? Thanks, Nina Dubois",onboarding,neutral
+CONV-00578,ACC-016,2026-11-28,support_ticket,"Hi team, Is it possible to export all visit insights to Excel or Power BI? Thanks, Felix Becker",manager_reporting,neutral
+CONV-00579,ACC-013,2026-11-28,support_ticket,"Hi team, Can reps record in Dutch and still get the summary in English for the manager? You can call me on +32 497 63 50 81. Jan Janssens",language,neutral
+CONV-00580,ACC-004,2026-11-28,support_ticket,"Can reps record in French and still get the summary in English for the manager? Cheers, Julie Schmidt",language,neutral
+CONV-00581,ACC-005,2026-11-29,cs_call_note,"The app crashed in a basement with no network and the whole visit note was gone. Thanks, Thomas Willems",offline,negative
+CONV-00582,ACC-015,2026-11-29,support_ticket,"Hello, The iPhone app freezes when I try to edit a note. Cheers, Sofie Müller",mobile_bugs,negative
+CONV-00583,ACC-016,2026-11-29,cs_call_note,"Hello, How do I add new users and assign them to the right team? Best regards, Felix Fontaine (felix.fontaine@tidewater.example)",onboarding,neutral
+CONV-00584,ACC-012,2026-11-29,in_app_chat,"Good morning, The Dynamics sync failed again for three of my reps. Can you check what is going on? You can call me on +32 490 10 72 54. Wout Jacobs",crm_sync,negative
+CONV-00585,ACC-004,2026-11-30,support_ticket,"Good morning, Our VP asked if we can see trends across all visit notes, not just per rep. You can call me on +32 480 50 84 45. Claire Becker",manager_reporting,neutral
+CONV-00586,ACC-022,2026-11-30,support_ticket,"Hello, Do you have a DPA we can sign? Works council wants to review the tool. Thanks, Pieter Becker",privacy,neutral
+CONV-00587,ACC-021,2026-11-30,support_ticket,"Is there an offline mode? Half of our visits are in plants with no coverage. Thanks, Lukas Lambert",offline,negative
+CONV-00588,ACC-026,2026-11-30,support_ticket,"Hi Wout, The Android app drains the battery very fast during long drives. Best regards, Pieter Becker (pieter.becker@granite.example)",mobile_bugs,negative
+CONV-00589,ACC-005,2026-11-30,cs_call_note,"Hi team, Our VP asked if we can see trends across all visit notes, not just per rep. Thanks, Camille Maes",manager_reporting,negative
+CONV-00590,ACC-005,2026-12-01,support_ticket,"Hi Lisa, Can we get a dashboard per region showing competitor mentions?",manager_reporting,neutral
+CONV-00591,ACC-020,2026-12-01,in_app_chat,"Hi Wout, How do I add new users and assign them to the right team? Best regards, Jan De Smet (jan.desmet@verdant.example)",onboarding,neutral
+CONV-00592,ACC-010,2026-12-02,support_ticket,"Hi team, Can reps record in French and still get the summary in English for the manager? Best regards, Bram Maes (bram.maes@polaris.example)",language,neutral
+CONV-00593,ACC-010,2026-12-02,support_ticket,"Hi Wout, The app crashed in a basement with no network and the whole visit note was gone. You can call me on +32 488 88 31 14. Sofie Wagner",offline,negative
+CONV-00594,ACC-002,2026-12-02,support_ticket,"Hi team, Where can I find a short guide to share with new users? You can call me on +32 476 22 98 26. Jan Lambert",onboarding,neutral
+CONV-00595,ACC-012,2026-12-02,support_ticket,"Hello, The app crashed in a basement with no network and the whole visit note was gone. Cheers, Julie Lambert",offline,negative
+CONV-00596,ACC-005,2026-12-02,cs_call_note,"Hi Wout, Sync to Dynamics takes hours instead of minutes. Managers can't see this week's visits.",crm_sync,negative
+CONV-00597,ACC-011,2026-12-03,support_ticket,"After the last update the app logs me out every day. Thanks, Bram Mertens",mobile_bugs,negative
+CONV-00598,ACC-006,2026-12-03,support_ticket,"Mixed French and English in one recording gives strange summaries. Any tips? Best regards, Emma Janssens (emma.janssens@helix.example)",language,neutral
+CONV-00599,ACC-014,2026-12-03,support_ticket,"Good morning, Opportunities in HubSpot get overwritten when the note syncs. This is a serious problem for our pipeline reviews. Best regards, Marc Peeters (marc.peeters@alder.example)",crm_sync,negative
+CONV-00600,ACC-019,2026-12-03,in_app_chat,"Hello, How do I add new users and assign them to the right team?",onboarding,neutral
+CONV-00601,ACC-017,2026-12-03,support_ticket,"Hi Wout, The Android app drains the battery very fast during long drives. Cheers, Thomas De Smet",mobile_bugs,negative
+CONV-00602,ACC-010,2026-12-03,in_app_chat,"Hi Lisa, Visit notes are not showing up in Salesforce since yesterday. Our reps are logging everything twice now. Cheers, Jonas Jacobs",crm_sync,negative
+CONV-00603,ACC-028,2026-12-03,cs_call_note,"Hello, Visit notes are not showing up in Dynamics since yesterday. Our reps are logging everything twice now.",crm_sync,negative
+CONV-00604,ACC-004,2026-12-03,in_app_chat,"Could you help us set up the templates for our visit reports? Best regards, Emma Wagner (emma.wagner@kestrel.example)",onboarding,neutral
+CONV-00605,ACC-022,2026-12-04,in_app_chat,"Hi team, Can we get a dashboard per region showing competitor mentions? Best regards, Pieter Willems (pieter.willems@bellwether.example)",manager_reporting,neutral
+CONV-00606,ACC-012,2026-12-04,support_ticket,"Good morning, Our VP asked if we can see trends across all visit notes, not just per rep.",manager_reporting,negative
+CONV-00607,ACC-026,2026-12-04,in_app_chat,"Good morning, Some summaries leave out the next steps the rep clearly mentioned in the recording.",transcription,negative
+CONV-00608,ACC-003,2026-12-04,cs_call_note,Do you have a DPA we can sign? Works council wants to review the tool.,privacy,neutral
+CONV-00609,ACC-005,2026-12-04,support_ticket,"Hi team, Our French-speaking team in Wallonia wants the interface in French. Is that on the roadmap? Cheers, Lukas Peeters",language,neutral
+CONV-00610,ACC-013,2026-12-04,cs_call_note,"Good morning, Our French-speaking team in Wallonia wants the interface in French. Is that on the roadmap? Best regards, Koen Schmidt (koen.schmidt@corvid.example)",language,neutral
+CONV-00611,ACC-013,2026-12-04,support_ticket,"Hello, Our VP asked if we can see trends across all visit notes, not just per rep. Cheers, Jonas De Smet",manager_reporting,neutral
+CONV-00612,ACC-013,2026-12-04,cs_call_note,"Good morning, Where can I find a short guide to share with new users? Best regards, Pieter Becker (pieter.becker@corvid.example)",onboarding,neutral
+CONV-00613,ACC-001,2026-12-05,support_ticket,"Hi team, Voice notes recorded in the car are hard to understand for the app, lots of wrong words. Thanks, Nina Schmidt",transcription,negative
+CONV-00614,ACC-006,2026-12-05,in_app_chat,"Hi team, The follow-up email drafts are a big hit with the team. Thanks, Camille Claes",praise,positive
+CONV-00615,ACC-009,2026-12-05,support_ticket,"Hi Lisa, Mixed Dutch and English in one recording gives strange summaries. Any tips? Best regards, Anna Willems (anna.willems@solvic.example)",language,neutral
+CONV-00616,ACC-002,2026-12-05,cs_call_note,"Good morning, Just wanted to say the reps love the meeting prep, it saves them a lot of time. Cheers, Nina Janssens",praise,positive
+CONV-00617,ACC-023,2026-12-05,cs_call_note,"Hi team, Do you have a DPA we can sign? Works council wants to review the tool. Cheers, Lena Willems",privacy,neutral
+CONV-00618,ACC-008,2026-12-06,cs_call_note,"Hi team, Do you support German dialects? Our Bavarian reps struggle a bit. Thanks, Nina Mertens",language,neutral
+CONV-00619,ACC-022,2026-12-06,cs_call_note,"Hello, Could you help us set up the templates for our visit reports? You can call me on +32 481 70 40 34. Julie Janssens",onboarding,neutral
+CONV-00620,ACC-021,2026-12-06,support_ticket,"Hello, Do you have a DPA we can sign? Works council wants to review the tool. Best regards, Koen Lambert (koen.lambert@nordkap.example)",privacy,negative
+CONV-00621,ACC-024,2026-12-06,in_app_chat,"Hi Lisa, Do you have a DPA we can sign? Works council wants to review the tool. Thanks, Lukas Jacobs",privacy,neutral
+CONV-00622,ACC-013,2026-12-06,support_ticket,"Hello, We have 12 new reps starting next month. Can you run a training session for them? Best regards, Koen Becker (koen.becker@corvid.example)",onboarding,neutral
+CONV-00623,ACC-016,2026-12-07,in_app_chat,"Hi Lisa, After the last update the app logs me out every day. Best regards, Camille Dubois (camille.dubois@tidewater.example)",mobile_bugs,negative
+CONV-00624,ACC-001,2026-12-07,support_ticket,"Hi Jo, Could you help us set up the templates for our visit reports? You can call me on +32 474 38 28 20. Sofie Willems",onboarding,neutral
+CONV-00625,ACC-006,2026-12-07,cs_call_note,"Hello, Is it possible to export all visit insights to Excel or Power BI? Cheers, Jan Fontaine",manager_reporting,neutral
+CONV-00626,ACC-025,2026-12-08,support_ticket,"Hi team, We keep getting a sync error on custom fields in Salesforce. Is there a fix planned?",crm_sync,negative
+CONV-00627,ACC-028,2026-12-08,support_ticket,"Voice notes recorded in the car are hard to understand for the app, lots of wrong words. You can call me on +32 487 90 24 74. Sofie Willems",transcription,negative
+CONV-00628,ACC-027,2026-12-09,support_ticket,"We keep getting a sync error on custom fields in Dynamics. Is there a fix planned? Cheers, Sarah Dubois",crm_sync,negative
+CONV-00629,ACC-026,2026-12-09,support_ticket,"Hi Lisa, Great job on the last update, the summaries are much better now.",praise,positive
+CONV-00630,ACC-002,2026-12-09,cs_call_note,"The iPhone app freezes when I try to edit a note. Best regards, Lukas Mertens (lukas.mertens@brightline.example)",mobile_bugs,negative
+CONV-00631,ACC-003,2026-12-09,support_ticket,"Hello, The app crashed in a basement with no network and the whole visit note was gone.",offline,negative
+CONV-00632,ACC-028,2026-12-10,support_ticket,"We want to reduce the number of seats at renewal, several reps don't use it. Thanks, Koen Schmidt",billing_seats,neutral
+CONV-00633,ACC-008,2026-12-11,support_ticket,"Hi Wout, Is there an offline mode? Half of our visits are in plants with no coverage.",offline,negative
+CONV-00634,ACC-021,2026-12-11,in_app_chat,"Good morning, Our VP asked if we can see trends across all visit notes, not just per rep. You can call me on +32 489 41 66 66. Jonas Müller",manager_reporting,negative
+CONV-00635,ACC-029,2026-12-12,cs_call_note,"Good morning, We keep getting a sync error on custom fields in Salesforce. Is there a fix planned? Thanks, Felix Peeters",crm_sync,negative
+CONV-00636,ACC-015,2026-12-12,cs_call_note,"How do I add new users and assign them to the right team? Thanks, Camille Schmidt",onboarding,neutral
+CONV-00637,ACC-003,2026-12-12,support_ticket,"Good morning, We have 12 new reps starting next month. Can you run a training session for them? Thanks, Anna De Smet",onboarding,neutral
+CONV-00638,ACC-025,2026-12-12,support_ticket,"Hello, The Android app drains the battery very fast during long drives. You can call me on +32 470 15 68 59. Pieter Jacobs",mobile_bugs,negative
+CONV-00639,ACC-005,2026-12-12,support_ticket,"Good morning, Sync to HubSpot takes hours instead of minutes. Managers can't see this week's visits. Cheers, Sofie Willems",crm_sync,negative
+CONV-00640,ACC-007,2026-12-13,in_app_chat,"Hello, Where can I find a short guide to share with new users?",onboarding,neutral
+CONV-00641,ACC-011,2026-12-13,cs_call_note,"Hello, Can you send the invoice for Q3 again? Finance can't find it. Thanks, Jan Müller",billing_seats,neutral
+CONV-00642,ACC-028,2026-12-13,support_ticket,"Good morning, Our VP asked if we can see trends across all visit notes, not just per rep.",manager_reporting,neutral
+CONV-00643,ACC-021,2026-12-13,cs_call_note,"Is it possible to export all visit insights to Excel or Power BI? Thanks, Marc Wagner",manager_reporting,neutral
+CONV-00644,ACC-016,2026-12-14,in_app_chat,"Good morning, Can reps record in French and still get the summary in English for the manager? You can call me on +32 490 22 82 70. Julie De Smet",language,neutral
+CONV-00645,ACC-014,2026-12-14,support_ticket,"Hi Wout, Some summaries leave out the next steps the rep clearly mentioned in the recording.",transcription,negative
+CONV-00646,ACC-029,2026-12-14,support_ticket,"Good morning, Is it possible to export all visit insights to Excel or Power BI? Cheers, Sofie Müller",manager_reporting,neutral
+CONV-00647,ACC-016,2026-12-14,support_ticket,"Hi team, The Android app drains the battery very fast during long drives. Best regards, Sarah Fontaine (sarah.fontaine@tidewater.example)",mobile_bugs,negative
+CONV-00648,ACC-018,2026-12-15,support_ticket,"Hello, Can we get a dashboard per region showing competitor mentions? Best regards, Claire Laurent (claire.laurent@halcyon.example)",manager_reporting,neutral
+CONV-00649,ACC-001,2026-12-15,in_app_chat,"Good morning, Can you send the invoice for Q3 again? Finance can't find it.",billing_seats,negative
+CONV-00650,ACC-022,2026-12-15,support_ticket,"Hi team, We keep getting a sync error on custom fields in Salesforce. Is there a fix planned? Best regards, Thomas Schmidt (thomas.schmidt@bellwether.example)",crm_sync,negative
+CONV-00651,ACC-022,2026-12-16,support_ticket,"How does pricing work if we add another business unit? Cheers, Wout Lambert",billing_seats,neutral
+CONV-00652,ACC-012,2026-12-16,support_ticket,"Hi team, Can we get a dashboard per region showing competitor mentions? Cheers, Sarah Wagner",manager_reporting,neutral
+CONV-00653,ACC-012,2026-12-16,in_app_chat,"Hi Jo, Opportunities in Salesforce get overwritten when the note syncs. This is a serious problem for our pipeline reviews. You can call me on +32 493 42 22 33. Felix Müller",crm_sync,negative
+CONV-00654,ACC-008,2026-12-16,support_ticket,"Hi Jo, Could you help us set up the templates for our visit reports? Best regards, Thomas Peeters (thomas.peeters@ardenne.example)",onboarding,neutral
+CONV-00655,ACC-012,2026-12-17,cs_call_note,"Hi team, We keep getting a sync error on custom fields in Salesforce. Is there a fix planned? Best regards, Wout Laurent (wout.laurent@scheldt.example)",crm_sync,negative
+CONV-00656,ACC-022,2026-12-17,cs_call_note,"Good morning, Can we get a dashboard per region showing competitor mentions? Thanks, Claire Dubois",manager_reporting,neutral
+CONV-00657,ACC-027,2026-12-17,cs_call_note,"Hi Jo, Just wanted to say the reps love the meeting prep, it saves them a lot of time.",praise,positive
+CONV-00658,ACC-011,2026-12-18,in_app_chat,"Hi Wout, Some summaries leave out the next steps the rep clearly mentioned in the recording. Thanks, Emma Laurent",transcription,negative
+CONV-00659,ACC-023,2026-12-18,cs_call_note,"Hello, The app crashed in a basement with no network and the whole visit note was gone. You can call me on +32 475 38 96 43. Bram Schmidt",offline,negative
+CONV-00660,ACC-025,2026-12-18,support_ticket,"Hello, Great job on the last update, the summaries are much better now. Best regards, Chloé Peeters (chloé.peeters@zephyr.example)",praise,positive
+CONV-00661,ACC-026,2026-12-18,cs_call_note,"Hi team, Sales managers would love a weekly overview of what customers mention most. Best regards, Lena Dubois (lena.dubois@granite.example)",manager_reporting,neutral
+CONV-00662,ACC-002,2026-12-18,support_ticket,"Hello, The transcription misses a lot of product names, especially our part numbers. You can call me on +32 470 14 90 80. Anna Müller",transcription,negative
+CONV-00663,ACC-018,2026-12-18,support_ticket,"Hello, Our admin time went down a lot since we rolled out the app. Thanks team! You can call me on +32 482 16 84 57. Lena Laurent",praise,positive
+CONV-00664,ACC-020,2026-12-19,support_ticket,"Hi Lisa, We have 12 new reps starting next month. Can you run a training session for them? Best regards, Claire Wagner (claire.wagner@verdant.example)",onboarding,neutral
+CONV-00665,ACC-003,2026-12-19,support_ticket,"Hi Lisa, Can reps record in Dutch and still get the summary in English for the manager? Thanks, Lena Peeters",language,neutral

@@ -1,0 +1,31 @@
+account_id,account_name,industry,country,primary_language,plan,seats_purchased,arr_eur,contract_start,renewal_date,csm_team,_story
+ACC-001,Northwind Foods,Consumer goods,United States,en,Starter,11,5940,2025-03-17,2027-03-17,Team C,declining
+ACC-002,Brightline Solar,Energy,Netherlands,nl,Starter,19,10260,2025-09-15,2027-09-15,Team A,healthy
+ACC-003,Vandermeer Foods,Consumer goods,Belgium,nl,Growth,48,28800,2025-01-27,2027-01-27,Team A,healthy
+ACC-004,Kestrel Bakeries,Consumer goods,France,fr,Growth,29,17400,2026-10-05,2027-10-05,Team A,new
+ACC-005,Ostend Energy,Energy,Germany,de,Starter,13,7020,2026-03-30,2027-03-30,Team C,friction
+ACC-006,Helix Bakeries,Consumer goods,France,fr,Starter,17,9180,2024-11-18,2027-11-18,Team C,healthy
+ACC-007,Meridian Pumps,Industrial equipment,United Kingdom,en,Starter,21,11340,2025-03-24,2027-03-24,Team B,healthy
+ACC-008,Ardenne Compressors,Industrial equipment,United States,en,Starter,20,10800,2025-03-10,2027-03-10,Team B,healthy
+ACC-009,Solvic Home Care,Consumer goods,United Kingdom,en,Growth,53,31800,2026-03-09,2027-03-09,Team A,healthy
+ACC-010,Polaris Bakeries,Consumer goods,Belgium,fr,Enterprise,222,146520,2025-09-08,2027-09-08,Team B,healthy
+ACC-011,Lumen Tools,Industrial equipment,United Kingdom,en,Starter,17,9180,2025-10-27,2027-10-27,Team C,healthy
+ACC-012,Scheldt Orthopedics,Medtech,Germany,de,Growth,35,21000,2024-12-16,2026-12-16,Team B,friction
+ACC-013,Corvid Diagnostics,Medtech,United States,en,Starter,21,11340,2026-10-12,2027-10-12,Team A,new
+ACC-014,Alder Machinery,Industrial equipment,Germany,de,Growth,47,28200,2025-02-17,2027-02-17,Team A,declining
+ACC-015,Brabant Diagnostics,Medtech,Belgium,fr,Enterprise,172,113520,2025-09-15,2027-09-15,Team B,healthy
+ACC-016,Tidewater Grid Services,Energy,Belgium,fr,Growth,49,29400,2026-10-26,2027-10-26,Team A,new
+ACC-017,Quarry Diagnostics,Medtech,United Kingdom,en,Enterprise,95,62700,2025-07-14,2027-07-14,Team B,healthy
+ACC-018,Halcyon Solar,Energy,Belgium,fr,Starter,23,12420,2026-04-13,2027-04-13,Team C,healthy
+ACC-019,Ironbridge Energy,Energy,United States,en,Starter,22,11880,2025-02-10,2027-02-10,Team A,declining
+ACC-020,Verdant Orthopedics,Medtech,United States,en,Enterprise,127,83820,2025-06-02,2027-06-02,Team B,healthy
+ACC-021,Nordkap Hydraulics,Industrial equipment,Germany,de,Enterprise,108,71280,2025-03-24,2027-03-24,Team B,declining
+ACC-022,Bellwether Foods,Consumer goods,United Kingdom,en,Enterprise,199,131340,2026-10-19,2027-10-19,Team A,new
+ACC-023,Castellan Bakeries,Consumer goods,Belgium,nl,Growth,28,16800,2024-11-25,2027-11-25,Team B,healthy
+ACC-024,Rivage Surgical,Medtech,Belgium,nl,Enterprise,155,102300,2025-01-06,2027-01-06,Team C,friction
+ACC-025,Zephyr Beverages,Consumer goods,France,fr,Starter,20,10800,2025-03-10,2027-03-10,Team C,healthy
+ACC-026,Granite Beverages,Consumer goods,Belgium,fr,Growth,66,39600,2026-02-02,2027-02-02,Team A,healthy
+ACC-027,Hollis Tools,Industrial equipment,Netherlands,nl,Growth,45,27000,2025-09-01,2027-09-01,Team A,friction
+ACC-028,Mosan Machinery,Industrial equipment,United States,en,Growth,52,31200,2026-04-27,2027-04-27,Team A,healthy
+ACC-029,Fjord Compressors,Industrial equipment,France,fr,Starter,18,9720,2026-02-23,2027-02-23,Team A,healthy
+ACC-030,Lys Energy,Energy,United States,en,Enterprise,206,135960,2025-05-05,2027-05-05,Team A,declining

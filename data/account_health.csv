@@ -1,0 +1,31 @@
+account_id,account_name,industry,country,plan,arr_eur,renewal_date,health_score,risk_band,usage_trend,seat_utilisation,sync_error_rate,negative_share_8w,conversations_8w,reasons,_story
+ACC-030,Lys Energy,Energy,United States,Enterprise,135960,2027-05-05,20,High risk,-0.55,0.295,0.016,0.714,7,Active users -55% vs previous 8 weeks; Only 29% of seats active; 71% of recent conversations negative; Seat reduction / renewal review mentioned,declining
+ACC-014,Alder Machinery,Industrial equipment,Germany,Growth,28200,2027-02-17,29,High risk,-0.568,0.271,0.015,0.75,8,Active users -57% vs previous 8 weeks; Only 27% of seats active; 75% of recent conversations negative,declining
+ACC-019,Ironbridge Energy,Energy,United States,Starter,11880,2027-02-10,33,High risk,-0.573,0.216,0.041,0.5,2,Active users -57% vs previous 8 weeks; Only 22% of seats active; 50% of recent conversations negative,declining
+ACC-001,Northwind Foods,Consumer goods,United States,Starter,5940,2027-03-17,40,High risk,-0.633,0.25,0.0,0.429,7,Active users -63% vs previous 8 weeks; Only 25% of seats active; 43% of recent conversations negative,declining
+ACC-021,Nordkap Hydraulics,Industrial equipment,Germany,Enterprise,71280,2027-03-24,40,High risk,-0.581,0.238,0.014,0.4,10,Active users -58% vs previous 8 weeks; Only 24% of seats active; 40% of recent conversations negative,declining
+ACC-024,Rivage Surgical,Medtech,Belgium,Enterprise,102300,2027-01-06,44,High risk,-0.206,0.606,0.204,0.545,11,Active users -21% vs previous 8 weeks; CRM sync error rate 20%; 55% of recent conversations negative; Seat reduction / renewal review mentioned,friction
+ACC-005,Ostend Energy,Energy,Germany,Starter,7020,2027-03-30,46,High risk,-0.165,0.635,0.259,0.714,14,Active users -16% vs previous 8 weeks; CRM sync error rate 26%; 71% of recent conversations negative; Seat reduction / renewal review mentioned,friction
+ACC-027,Hollis Tools,Industrial equipment,Netherlands,Growth,27000,2027-09-01,48,High risk,-0.189,0.594,0.22,0.8,10,Active users -19% vs previous 8 weeks; CRM sync error rate 22%; 80% of recent conversations negative,friction
+ACC-012,Scheldt Orthopedics,Medtech,Germany,Growth,21000,2026-12-16,52,High risk,-0.125,0.55,0.251,0.714,7,Active users -12% vs previous 8 weeks; CRM sync error rate 25%; 71% of recent conversations negative,friction
+ACC-008,Ardenne Compressors,Industrial equipment,United States,Starter,10800,2027-03-10,75,Healthy,-0.061,0.575,0.0,0.667,6,67% of recent conversations negative,healthy
+ACC-028,Mosan Machinery,Industrial equipment,United States,Growth,31200,2027-04-27,79,Healthy,0.065,0.75,0.012,0.6,10,60% of recent conversations negative; Seat reduction / renewal review mentioned,healthy
+ACC-009,Solvic Home Care,Consumer goods,United Kingdom,Growth,31800,2027-03-09,79,Healthy,0.0,0.571,0.014,0.75,4,75% of recent conversations negative,healthy
+ACC-011,Lumen Tools,Industrial equipment,United Kingdom,Starter,9180,2027-10-27,80,Healthy,0.056,0.691,0.009,0.8,5,80% of recent conversations negative,healthy
+ACC-016,Tidewater Grid Services,Energy,Belgium,Growth,29400,2027-10-26,84,Healthy,1.226,0.602,0.007,0.615,13,"62% of recent conversations negative; New account (7 weeks live), still ramping up",new
+ACC-023,Castellan Bakeries,Consumer goods,Belgium,Growth,16800,2027-11-25,86,Healthy,0.057,0.741,0.015,0.571,7,57% of recent conversations negative,healthy
+ACC-025,Zephyr Beverages,Consumer goods,France,Starter,10800,2027-03-10,87,Healthy,-0.016,0.762,0.008,0.5,6,50% of recent conversations negative,healthy
+ACC-013,Corvid Diagnostics,Medtech,United States,Starter,11340,2027-10-12,88,Healthy,1.022,0.738,0.008,0.286,14,"Seat reduction / renewal review mentioned; New account (9 weeks live), still ramping up",new
+ACC-018,Halcyon Solar,Energy,Belgium,Starter,12420,2027-04-13,91,Healthy,0.008,0.707,0.029,0.333,12,Seat reduction / renewal review mentioned,healthy
+ACC-006,Helix Bakeries,Consumer goods,France,Starter,9180,2027-11-18,92,Healthy,0.009,0.868,0.008,0.429,7,43% of recent conversations negative,healthy
+ACC-010,Polaris Bakeries,Consumer goods,Belgium,Enterprise,146520,2027-09-08,92,Healthy,0.076,0.648,0.008,0.429,7,43% of recent conversations negative,healthy
+ACC-015,Brabant Diagnostics,Medtech,Belgium,Enterprise,113520,2027-09-15,92,Healthy,-0.02,0.725,0.016,0.286,7,Seat reduction / renewal review mentioned,healthy
+ACC-026,Granite Beverages,Consumer goods,Belgium,Growth,39600,2027-02-02,93,Healthy,0.0,0.591,0.015,0.4,10,40% of recent conversations negative,healthy
+ACC-004,Kestrel Bakeries,Consumer goods,France,Growth,17400,2027-10-05,93,Healthy,0.796,0.672,0.012,0.4,10,"40% of recent conversations negative; New account (10 weeks live), still ramping up",new
+ACC-007,Meridian Pumps,Industrial equipment,United Kingdom,Starter,11340,2027-03-24,96,Healthy,0.007,0.81,0.026,0.333,6,No warning signals,healthy
+ACC-029,Fjord Compressors,Industrial equipment,France,Starter,9720,2027-02-23,96,Healthy,0.043,0.833,0.012,0.333,6,No warning signals,healthy
+ACC-002,Brightline Solar,Energy,Netherlands,Starter,10260,2027-09-15,97,Healthy,0.035,0.579,0.014,0.286,7,No warning signals,healthy
+ACC-003,Vandermeer Foods,Consumer goods,Belgium,Growth,28800,2027-01-27,97,Healthy,-0.029,0.688,0.007,0.125,8,No warning signals,healthy
+ACC-017,Quarry Diagnostics,Medtech,United Kingdom,Enterprise,62700,2027-07-14,99,Healthy,-0.006,0.666,0.013,0.2,5,No warning signals,healthy
+ACC-022,Bellwether Foods,Consumer goods,United Kingdom,Enterprise,131340,2027-10-19,100,Healthy,1.023,0.661,0.01,0.174,23,"New account (8 weeks live), still ramping up",new
+ACC-020,Verdant Orthopedics,Medtech,United States,Enterprise,83820,2027-06-02,100,Healthy,0.005,0.652,0.013,0.0,6,No warning signals,healthy
